@@ -12,7 +12,7 @@ export interface Guest {
   seats?: number;
 }
 
-const GuestContext = createContext<Guest | null>(null);
+export const GuestContext = createContext<Guest | null>(null);
 export const useGuest = () => useContext(GuestContext);
 
 type Stage = 'intro' | 'revealed' | 'done';

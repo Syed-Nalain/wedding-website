@@ -1,0 +1,191 @@
+/* Badshahi Dusk. Red sandstone, white marble, a gold finial against the evening sky. */
+.tw[data-theme='badshahi'] {
+  --bg: #f7efe2;
+  --bg-2: #eddcc3;
+  --ink: #3a1a10;
+  --muted: #7a5a48;
+  --accent: #9b3320;
+  --on-accent: #fff;
+  --accent-2: #c9962f;
+  --accent-3: #1d6b57;
+  --card: #fffaf2;
+  --card-ink: #3a1a10;
+  --card-muted: #7a5a48;
+  --card-accent: #9b3320;
+  --line: rgba(155, 51, 32, 0.28);
+  --radius: 4px;
+  --btn-radius: 3px;
+  --shadow: 0 12px 30px rgba(90, 30, 15, 0.22);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), Georgia, serif;
+  --names-size: clamp(3.6rem, 18vw, 8.4rem);
+  --names-case: uppercase;
+  --names-track: 0.04em;
+  --sc-1: #8a3118;
+  --sc-2: #d58a58;
+  --sc-ink: rgba(255, 244, 224, 0.85);
+  --sc-font: 'Forum', serif;
+  font-size: 1.06rem;
+  background: var(--bg) var(--pat-b);
+  background-size: 48px 48px;
+}
+
+/* Hero: dusk sky behind dark sandstone type, marble skyline at the foot */
+[data-theme='badshahi'] .hero {
+  --ink: #fff4e0;
+  --muted: #f3d8bf;
+  --accent: #f2c75c;
+  color: #fff4e0;
+  background: linear-gradient(180deg, #4a1a22 0%, #8c2f1b 45%, #d4743a 78%, #f1b36a 100%);
+  padding-bottom: 170px;
+  align-items: start;
+  padding-top: 6rem;
+}
+[data-theme='badshahi'] .hero-art {
+  top: auto;
+  height: 300px;
+  z-index: 0;
+}
+.bd-sky {
+  width: 100%;
+  height: 100%;
+}
+[data-theme='badshahi'] .hero-names .n {
+  color: #fff4e0;
+  text-shadow: 0 4px 0 rgba(90, 20, 10, 0.5);
+}
+[data-theme='badshahi'] .hero-names .n2 {
+  color: #f2c75c;
+}
+[data-theme='badshahi'] .hero-bism {
+  color: #f2c75c;
+}
+[data-theme='badshahi'] .hero-invite {
+  color: #ffe9cc;
+}
+[data-theme='badshahi'] .hero-cue {
+  background: #fff4e0;
+  color: #7a2412;
+  border-color: #fff4e0;
+}
+[data-theme='badshahi'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 80% 30%, rgba(255, 220, 150, 0.5), transparent 28%),
+    radial-gradient(1.5px 1.5px at 20% 12%, #fff 50%, transparent) ,
+    radial-gradient(1.5px 1.5px at 60% 8%, #fff 50%, transparent),
+    radial-gradient(1.5px 1.5px at 35% 20%, #fff 50%, transparent);
+  z-index: 0;
+}
+[data-theme='badshahi'] .h2 {
+  color: #9b3320;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+[data-theme='badshahi'] .scratch-sec {
+  background: var(--pat-a);
+  background-size: 80px 40px;
+  position: relative;
+}
+[data-theme='badshahi'] .scratch-sec::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(60, 14, 6, 0.4);
+}
+[data-theme='badshahi'] .scratch-sec .wrap {
+  position: relative;
+}
+[data-theme='badshahi'] .scratch-sec .h2,
+[data-theme='badshahi'] .scratch-sec .sc-hint,
+[data-theme='badshahi'] .scratch-sec .btn-link {
+  color: #fff4e0;
+}
+[data-theme='badshahi'] .sc {
+  border: 8px solid #fbf4e6;
+  border-radius: 4px;
+  outline: 3px solid #c9962f;
+  outline-offset: -2px;
+  background: #fbf4e6;
+}
+[data-theme='badshahi'] .ev {
+  border: 0;
+  border-top: 6px solid var(--fn);
+}
+[data-theme='badshahi'] .ev-date {
+  background: #fbf4e6;
+  color: var(--fn);
+  border-inline-end: 3px dashed var(--fn);
+}
+[data-theme='badshahi'] .family {
+  border: 0;
+  border-bottom: 4px solid #c9962f;
+  background: #fbf4e6;
+}
+[data-theme='badshahi'] .tick-u {
+  border: 2px solid #9b3320;
+  border-radius: 2px;
+}
+[data-theme='badshahi'] .foot {
+  background: #3a1a10;
+  --muted: #e9d3bd;
+  --ink: #fff4e0;
+  color: #fff4e0;
+}
+[data-theme='badshahi'] .foot-tag {
+  color: #f2c75c;
+}
+
+/* ---- Entrance: the great gate ---- */
+[data-theme='badshahi'] .ent {
+  --ent-bg: #3a1a10;
+}
+[data-theme='badshahi'] .ent-a {
+  background: var(--pat-a);
+  background-size: 80px 40px;
+  box-shadow: inset 0 -16px 0 #fbf4e6, inset 0 -22px 0 #c9962f;
+}
+.bd-gate {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.bd-arch {
+  width: min(78vw, 360px);
+  height: min(78svh, 600px);
+  border-radius: 999px 999px 0 0;
+  background: linear-gradient(#1a0b08, #3a1a10);
+  border: 10px solid #fbf4e6;
+  box-shadow: 0 0 0 4px #c9962f, 0 0 80px rgba(0, 0, 0, 0.7) inset;
+  margin-top: 6svh;
+}
+.bd-star {
+  position: absolute;
+  top: calc(50% - min(39svh, 300px) - 0.5rem);
+  width: 60px;
+}
+[data-theme='badshahi'] .ent-ui {
+  color: #fff4e0;
+  z-index: 3;
+  margin-top: 8svh;
+}
+[data-theme='badshahi'] .ent-names {
+  color: #f2c75c;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: clamp(2rem, 9vw, 3.4rem);
+}
+[data-theme='badshahi'] .ent-btn {
+  background: #f2c75c;
+  color: #3a1a10;
+  border-color: #fff4e0;
+  border-radius: 3px;
+}
+[data-theme='badshahi'] .ent-hint {
+  color: #ffe9cc;
+}

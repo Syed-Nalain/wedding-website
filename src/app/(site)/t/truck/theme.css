@@ -1,0 +1,337 @@
+/* Truck Art. Hot colours, black outlines, hard shadows. */
+.tw[data-theme='truck'] {
+  --bg: #fff3b8;
+  --bg-2: #ffd400;
+  --ink: #111;
+  --muted: #3b3b3b;
+  --accent: #e6195a;
+  --on-accent: #fff;
+  --accent-2: #00a6c7;
+  --accent-3: #1fa34a;
+  --card: #fff;
+  --card-ink: #111;
+  --card-muted: #3b3b3b;
+  --card-accent: #c20f49;
+  --line: #111;
+  --radius: 14px;
+  --btn-radius: 10px;
+  --shadow: 6px 6px 0 #111;
+  --f-d: var(--tf-d), Impact, sans-serif;
+  --f-n: var(--tf-n), Impact, sans-serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3rem, 14vw, 6.2rem);
+  --names-lh: 1.05;
+  --on-accent-2: #111;
+  --sc-1: #ffb000;
+  --sc-2: #fff08a;
+  --sc-ink: rgba(17, 17, 17, 0.8);
+  --sc-font: 'Bungee', Impact, sans-serif;
+  background: var(--bg) var(--pat-b);
+  background-size: 44px 44px;
+}
+
+[data-theme='truck'] .btn,
+[data-theme='truck'] .team,
+[data-theme='truck'] .game-card,
+[data-theme='truck'] .choice,
+[data-theme='truck'] .cq-opt {
+  border: 3px solid #111;
+  box-shadow: 4px 4px 0 #111;
+}
+[data-theme='truck'] .btn-link {
+  box-shadow: none;
+  border: 0;
+}
+[data-theme='truck'] .btn-gold {
+  background: #ffd400;
+  color: #111;
+  border-color: #111;
+  box-shadow: 4px 4px 0 #111;
+}
+[data-theme='truck'] .btn:hover,
+[data-theme='truck'] .game-card:not(:disabled):hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #111;
+}
+[data-theme='truck'] .btn-solid {
+  background: #e6195a;
+  border-color: #111;
+}
+[data-theme='truck'] .h2 {
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 #ffd400;
+}
+[data-theme='truck'] .eyebrow {
+  display: inline-block;
+  background: #111;
+  color: #ffd400;
+  padding: 0.2rem 0.8rem;
+  transform: rotate(-2deg);
+}
+
+/* Hero */
+[data-theme='truck'] .hero {
+  background: #00a6c7 var(--pat-b);
+  background-size: 44px 44px;
+}
+[data-theme='truck'] .hero-body {
+  background: #fff3b8;
+  border: 6px solid #111;
+  box-shadow: 0 0 0 6px #e6195a, 0 0 0 12px #111, 0 0 0 18px #ffd400, 0 0 0 24px #111;
+  padding: 5rem 1rem 3rem;
+}
+[data-theme='truck'] .hero::before,
+[data-theme='truck'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  height: 24px;
+  background: var(--pat-a) repeat-x 0 0 / 48px 24px;
+  z-index: 1;
+}
+[data-theme='truck'] .hero::before {
+  top: 0;
+}
+[data-theme='truck'] .hero::after {
+  bottom: 0;
+  transform: scaleY(-1);
+}
+[data-theme='truck'] .hero-names .n {
+  color: #e6195a;
+  text-shadow: 3px 3px 0 #111, 6px 6px 0 #ffd400;
+  -webkit-text-stroke: 2px #111;
+  paint-order: stroke fill;
+}
+[data-theme='truck'] .hero-names .n2 {
+  color: #00a6c7;
+}
+[data-theme='truck'] .hero-names .n [lang='ur'] {
+  -webkit-text-stroke: 0;
+  text-shadow: 3px 3px 0 #ffd400;
+  color: inherit;
+}
+[data-theme='truck'] .hero-names .amp {
+  background: #111;
+  color: #ffd400;
+  padding: 0.1rem 0.9rem;
+  border-radius: 99px;
+  font-family: var(--f-d);
+}
+[data-theme='truck'] .hero-kicker {
+  color: #111;
+  background: #ffd400;
+  padding: 0.25rem 0.8rem;
+  border: 3px solid #111;
+  transform: rotate(-1.5deg);
+  letter-spacing: 0.08em;
+}
+[data-theme='truck'] .hero-invite {
+  color: #111;
+  font-style: normal;
+  font-weight: 700;
+  font-family: var(--f-b);
+}
+[data-theme='truck'] .hero-bism {
+  color: #c20f49;
+}
+[data-theme='truck'] .hero-cue {
+  background: #111;
+  color: #ffd400;
+  border-color: #111;
+}
+.tk-corners {
+  position: absolute;
+  inset: 0;
+}
+.tk-corners span {
+  position: absolute;
+  animation: tk-spin 22s linear infinite;
+}
+.tk-corners .c1 {
+  top: 2.6rem;
+  inset-inline-start: -2.2rem;
+}
+.tk-corners .c2 {
+  top: 2.6rem;
+  inset-inline-end: -2.2rem;
+  animation-direction: reverse;
+}
+.tk-corners .c3 {
+  bottom: 2.4rem;
+  inset-inline-start: -1.6rem;
+}
+.tk-corners .c4 {
+  bottom: 2.4rem;
+  inset-inline-end: -1.6rem;
+  animation-direction: reverse;
+}
+@keyframes tk-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+[data-theme='truck'] .scratch-sec {
+  background: #e6195a var(--pat-b);
+  background-size: 44px 44px;
+}
+[data-theme='truck'] .scratch-sec .h2 {
+  color: #fff;
+  text-shadow: 3px 3px 0 #111;
+}
+[data-theme='truck'] .scratch-sec .sc-hint {
+  color: #fff;
+  font-weight: 700;
+}
+[data-theme='truck'] .scratch-sec .btn-link {
+  color: #fff;
+}
+[data-theme='truck'] .sc {
+  border: 6px solid #111;
+  border-radius: 10px;
+  outline: 4px solid #ffd400;
+  box-shadow: 8px 8px 0 #111;
+}
+[data-theme='truck'] .dc-day {
+  text-shadow: 3px 3px 0 #ffd400;
+}
+[data-theme='truck'] .ev,
+[data-theme='truck'] .family,
+[data-theme='truck'] .tick-u,
+[data-theme='truck'] .g-panel,
+[data-theme='truck'] .rsvp-box,
+[data-theme='truck'] .contacts li {
+  border: 3px solid #111;
+  box-shadow: 6px 6px 0 #111;
+}
+[data-theme='truck'] .ev-date {
+  border-inline-end: 3px solid #111;
+}
+[data-theme='truck'] .tick-n {
+  font-family: var(--f-d);
+}
+[data-theme='truck'] .count-sec {
+  background: #00a6c7;
+}
+[data-theme='truck'] .count-sec .h2,
+[data-theme='truck'] .count-sec .eyebrow {
+  color: #fff;
+}
+[data-theme='truck'] .count-sec .h2 {
+  text-shadow: 3px 3px 0 #111;
+}
+[data-theme='truck'] .games-sec {
+  background: #ffd400;
+}
+[data-theme='truck'] .games-sec .lead {
+  color: #111;
+  font-weight: 500;
+}
+[data-theme='truck'] .foot {
+  background: #111 var(--pat-a) repeat-x top / 48px 24px;
+  padding-top: 5rem;
+  color: #fff3b8;
+  --muted: #fff3b8;
+  --ink: #fff3b8;
+}
+[data-theme='truck'] .foot-tag {
+  color: #ffd400;
+}
+[data-theme='truck'] .foot .contacts li {
+  box-shadow: 4px 4px 0 #e6195a;
+}
+
+/* ---- Entrance: the back of a truck ---- */
+[data-theme='truck'] .ent {
+  --ent-bg: #5a5f66;
+  --ent-ink: #111;
+  background: linear-gradient(#80858c 0 55%, #3b3f45 55%);
+}
+.tk-panel {
+  width: min(92vw, 520px);
+  background: #fff3b8;
+  border: 8px solid #111;
+  box-shadow: 0 0 0 8px #e6195a, 0 0 0 16px #111, 0 18px 0 16px rgba(0, 0, 0, 0.35);
+  border-radius: 10px;
+  padding: 1.2rem 1rem 0;
+  text-align: center;
+  transform: translateY(-18svh);
+  overflow: hidden;
+}
+.tk-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tk-top svg {
+  animation: tk-spin 14s linear infinite;
+}
+.tk-big {
+  font-size: 2.1rem;
+  line-height: 1.6;
+  color: #c20f49;
+  text-shadow: 2px 2px 0 #111;
+}
+.tk-line {
+  font-family: var(--tf-d), Impact, sans-serif;
+  font-size: 1.5rem;
+  color: #00a6c7;
+  -webkit-text-stroke: 1.5px #111;
+  paint-order: stroke fill;
+  margin-block: 0.4rem 0.8rem;
+}
+.tk-line [lang='ur'] {
+  -webkit-text-stroke: 0;
+  font-size: 1.3rem;
+}
+.tk-stripe {
+  height: 24px;
+  margin-inline: -1rem;
+  background: var(--pat-a) repeat-x 0 0 / 48px 24px;
+}
+[data-theme='truck'] .ent-ui {
+  align-self: end;
+  margin-bottom: 7svh;
+  background: #111;
+  color: #ffd400;
+  border-radius: 14px;
+  border: 4px solid #ffd400;
+  padding: 1.2rem 1.6rem;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.4);
+}
+[data-theme='truck'] .ent-names {
+  font-family: var(--f-d);
+  font-size: clamp(1.5rem, 7vw, 2.2rem);
+}
+[data-theme='truck'] .ent-btn {
+  background: #e6195a;
+  color: #fff;
+  border: 3px solid #fff;
+  font-family: var(--f-d);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  border-radius: 10px;
+}
+[data-theme='truck'] .ent-hint {
+  color: #fff3b8;
+}
+[data-theme='truck'] .ent[data-phase='opening'] .tk-panel {
+  animation: tk-shake 0.5s, tk-go 1.2s 0.4s ease-in forwards;
+}
+@keyframes tk-shake {
+  20% {
+    translate: -8px 0;
+  }
+  50% {
+    translate: 8px 0;
+  }
+  80% {
+    translate: -4px 0;
+  }
+}
+@keyframes tk-go {
+  to {
+    transform: translateY(-18svh) scale(3);
+    opacity: 0;
+  }
+}

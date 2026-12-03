@@ -1,0 +1,110 @@
+/* Gallery home. Warm paper, quiet UI, so the designs stand out. */
+.tw.gal {
+  --bg: #f6f1e7;
+  --bg-2: #ece4d3;
+  --ink: #2a2118;
+  --muted: #6d6152;
+  --accent: #8a2c3f;
+  --on-accent: #fff;
+  --f-d: var(--f-gal-d), Georgia, serif;
+  --f-b: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  padding: 5rem 1.25rem 4rem;
+}
+
+.gal-head {
+  text-align: center;
+  max-width: 44rem;
+  margin: 0 auto 3rem;
+}
+
+.gal-title {
+  font-family: var(--f-d);
+  font-size: clamp(2.6rem, 10vw, 5rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.gal-group {
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+}
+
+.gal-h2 {
+  font-family: var(--f-d);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.gal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+.gal-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  height: 100%;
+  text-decoration: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s;
+}
+
+.gal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.gal-shot {
+  display: block;
+  aspect-ratio: 9 / 14;
+  background: var(--c-bg) center top / cover no-repeat;
+}
+
+.gal-meta {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.8rem 0.9rem 1rem;
+}
+
+.gal-name {
+  font-family: var(--f-d);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.gal-blurb {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.gal-dots {
+  display: flex;
+  gap: 5px;
+  margin-top: 0.3rem;
+}
+
+.gal-dots i {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.gal-foot {
+  text-align: center;
+  color: var(--muted);
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 2rem;
+}
+
+.gal-link {
+  font-weight: 600;
+}

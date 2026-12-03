@@ -1,0 +1,254 @@
+/* Neon Dholki. Night-club glow: hot pink, cyan, lime on near-black. */
+.tw[data-theme='neon'] {
+  --bg: #0c0614;
+  --bg-2: #14091f;
+  --ink: #f5eaff;
+  --muted: #b9a5d6;
+  --accent: #ff3ea5;
+  --on-accent: #fff;
+  --accent-2: #29f3ff;
+  --accent-3: #7a3cff;
+  --card: #170b26;
+  --card-ink: #f5eaff;
+  --card-muted: #b9a5d6;
+  --card-accent: #29f3ff;
+  --field: #0e0719;
+  --field-ink: #f5eaff;
+  --line: rgba(255, 62, 165, 0.55);
+  --radius: 18px;
+  --btn-radius: 999px;
+  --on-accent-2: #0c0614;
+  --shadow: 0 0 22px rgba(255, 62, 165, 0.35);
+  --f-d: var(--tf-d), system-ui, sans-serif;
+  --f-n: var(--tf-n), system-ui, sans-serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(2.6rem, 13.5vw, 8.2rem);
+  --names-lh: 0.88;
+  --names-case: uppercase;
+  --sc-1: #7a3cff;
+  --sc-2: #29f3ff;
+  --sc-ink: rgba(12, 6, 20, 0.8);
+  --sc-font: 'Righteous', sans-serif;
+  background: var(--bg) var(--pat-a);
+  background-size: 60px 60px;
+}
+
+[data-theme='neon'] .h2 {
+  color: #fff;
+  text-shadow: 0 0 6px #fff, 0 0 18px #ff3ea5, 0 0 40px #ff3ea5;
+  font-weight: 400;
+}
+[data-theme='neon'] .eyebrow {
+  color: #29f3ff;
+  text-shadow: 0 0 10px #29f3ff;
+}
+[data-theme='neon'] .btn {
+  box-shadow: 0 0 14px rgba(255, 62, 165, 0.6), inset 0 0 12px rgba(255, 62, 165, 0.3);
+}
+[data-theme='neon'] .btn-link {
+  box-shadow: none;
+  color: #29f3ff;
+}
+[data-theme='neon'] .btn-solid {
+  background: #ff3ea5;
+  border-color: #ff8cc8;
+}
+[data-theme='neon'] .btn-gold {
+  background: #29f3ff;
+  border-color: #29f3ff;
+  box-shadow: 0 0 20px rgba(41, 243, 255, 0.6);
+  color: #0c0614;
+}
+
+/* Hero */
+.nn-floor {
+  position: absolute;
+  inset-inline: -20%;
+  bottom: 0;
+  height: 48%;
+  background:
+    linear-gradient(transparent, rgba(255, 62, 165, 0.25)),
+    repeating-linear-gradient(90deg, rgba(41, 243, 255, 0.45) 0 2px, transparent 2px 60px),
+    repeating-linear-gradient(0deg, rgba(255, 62, 165, 0.5) 0 2px, transparent 2px 46px);
+  transform: perspective(380px) rotateX(62deg);
+  transform-origin: 50% 100%;
+  mask-image: linear-gradient(transparent, #000 60%);
+  -webkit-mask-image: linear-gradient(transparent, #000 60%);
+}
+[data-theme='neon'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(255, 62, 165, 0.28), transparent 45%), radial-gradient(circle at 85% 70%, rgba(41, 243, 255, 0.22), transparent 45%);
+}
+[data-theme='neon'] .hero-names .n {
+  color: #fff;
+  text-shadow: 0 0 4px #fff, 0 0 14px #ff3ea5, 0 0 34px #ff3ea5, 0 0 70px #ff3ea5;
+  animation: nn-flick 5s infinite;
+}
+[data-theme='neon'] .hero-names .n2 {
+  text-shadow: 0 0 4px #fff, 0 0 14px #29f3ff, 0 0 34px #29f3ff, 0 0 70px #29f3ff;
+  animation-delay: 1.3s;
+}
+[data-theme='neon'] .hero-names .n [lang='ur'] {
+  text-shadow: 0 0 10px currentColor;
+}
+@keyframes nn-flick {
+  0%, 18%, 22%, 62%, 64%, 100% {
+    opacity: 1;
+  }
+  20%, 63% {
+    opacity: 0.45;
+  }
+}
+[data-theme='neon'] .hero-names .amp {
+  color: #c6ff3a;
+  text-shadow: 0 0 12px #c6ff3a;
+  font-family: var(--f-d);
+}
+[data-theme='neon'] .hero-kicker {
+  color: #29f3ff;
+  text-shadow: 0 0 10px #29f3ff;
+}
+[data-theme='neon'] .hero-invite {
+  font-style: normal;
+  font-family: var(--f-b);
+  font-weight: 300;
+  color: #f5eaff;
+}
+[data-theme='neon'] .hero-bism {
+  color: #c6ff3a;
+  text-shadow: 0 0 10px rgba(198, 255, 58, 0.7);
+}
+[data-theme='neon'] .hero-cue {
+  border: 2px solid #29f3ff;
+  color: #29f3ff;
+  box-shadow: 0 0 14px #29f3ff, inset 0 0 12px rgba(41, 243, 255, 0.3);
+}
+
+[data-theme='neon'] .scratch-sec {
+  background: #14091f;
+}
+[data-theme='neon'] .sc {
+  border: 2px solid #29f3ff;
+  box-shadow: 0 0 18px #29f3ff, 0 0 50px rgba(41, 243, 255, 0.4);
+  background: #170b26;
+}
+[data-theme='neon'] .dc-day {
+  color: #fff;
+  text-shadow: 0 0 6px #fff, 0 0 20px #ff3ea5, 0 0 44px #ff3ea5;
+}
+[data-theme='neon'] .ev,
+[data-theme='neon'] .family,
+[data-theme='neon'] .tick-u,
+[data-theme='neon'] .g-panel,
+[data-theme='neon'] .rsvp-box,
+[data-theme='neon'] .contacts li {
+  border: 2px solid var(--glow, #ff3ea5);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--glow, #ff3ea5) 70%, transparent), inset 0 0 18px color-mix(in srgb, var(--glow, #ff3ea5) 22%, transparent);
+}
+[data-theme='neon'] .ev[data-fn='mehndi'] {
+  --glow: #c6ff3a;
+  --fn: #c6ff3a;
+}
+[data-theme='neon'] .ev[data-fn='barat'] {
+  --glow: #ff3ea5;
+  --fn: #ff3ea5;
+}
+[data-theme='neon'] .ev[data-fn='walima'] {
+  --glow: #29f3ff;
+  --fn: #29f3ff;
+}
+[data-theme='neon'] .ev-date {
+  background: transparent;
+  color: var(--fn);
+  text-shadow: 0 0 12px var(--fn);
+  border-bottom: 1px solid var(--fn);
+}
+[data-theme='neon'] .ev-actions .btn-solid {
+  background: transparent;
+  color: var(--fn);
+}
+[data-theme='neon'] .tick-n {
+  color: #fff;
+  text-shadow: 0 0 8px #29f3ff, 0 0 24px #29f3ff;
+}
+[data-theme='neon'] .team,
+[data-theme='neon'] .game-card {
+  border-color: rgba(255, 62, 165, 0.6);
+  background: #170b26;
+  color: #f5eaff;
+}
+[data-theme='neon'] .foot {
+  background: #07030d;
+}
+
+/* ---- Entrance: a dead neon sign that comes alive ---- */
+[data-theme='neon'] .ent {
+  --ent-bg: #07030d;
+  --ent-ink: #f5eaff;
+  background: radial-gradient(circle at 50% 40%, #1b0b2d, #05020a 70%);
+}
+.nn-sign {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  transform: translateY(-12svh);
+  filter: saturate(0.2) brightness(0.45);
+  transition: filter 0.6s;
+}
+.nn-dhol path,
+.nn-dhol ellipse {
+  filter: drop-shadow(0 0 6px currentColor);
+}
+.nn-word {
+  font-family: var(--f-n);
+  font-size: clamp(3.2rem, 17vw, 5.8rem);
+  line-height: 1;
+  color: #fff;
+  letter-spacing: 0.06em;
+}
+.nn-w1 {
+  text-shadow: 0 0 6px #fff, 0 0 18px #ff3ea5, 0 0 44px #ff3ea5;
+}
+.nn-w2 {
+  text-shadow: 0 0 6px #fff, 0 0 18px #29f3ff, 0 0 44px #29f3ff;
+}
+.nn-ur {
+  font-size: 1.6rem;
+  color: #c6ff3a;
+  text-shadow: 0 0 10px #c6ff3a;
+}
+[data-theme='neon'] .ent[data-phase='opening'] .nn-sign {
+  filter: none;
+  animation: nn-on 1s steps(1, end) forwards;
+}
+@keyframes nn-on {
+  0% { opacity: 0.3; }
+  10% { opacity: 1; }
+  18% { opacity: 0.25; }
+  30% { opacity: 1; }
+  38% { opacity: 0.5; }
+  52% { opacity: 1; }
+  100% { opacity: 1; }
+}
+[data-theme='neon'] .ent-ui {
+  align-self: end;
+  margin-bottom: 8svh;
+}
+[data-theme='neon'] .ent-names {
+  font-family: var(--f-d);
+  font-size: clamp(1.6rem, 7vw, 2.4rem);
+  color: #f5eaff;
+}
+[data-theme='neon'] .ent-btn {
+  background: transparent;
+  border: 3px solid #c6ff3a;
+  color: #c6ff3a;
+  box-shadow: 0 0 20px #c6ff3a, inset 0 0 14px rgba(198, 255, 58, 0.35);
+  text-shadow: 0 0 8px #c6ff3a;
+  text-transform: uppercase;
+}
+[data-theme='neon'] .ent-hint {
+  color: #b9a5d6;
+}

@@ -1,0 +1,210 @@
+/* Hunza Blossom. Glacier white, slate blue, apricot blossom pink. Light, airy, quiet. */
+.tw[data-theme='hunza'] {
+  --bg: #f6fafc;
+  --bg-2: #e3edf4;
+  --ink: #2b3b52;
+  --muted: #66788f;
+  --accent: #d9667a;
+  --on-accent: #fff;
+  --accent-2: #f2a65a;
+  --accent-3: #5f8fb0;
+  --card: #fff;
+  --card-ink: #2b3b52;
+  --card-muted: #66788f;
+  --card-accent: #c24d63;
+  --line: rgba(43, 59, 82, 0.16);
+  --radius: 4px;
+  --btn-radius: 999px;
+  --shadow: 0 1px 0 rgba(43, 59, 82, 0.06), 0 24px 50px -24px rgba(43, 59, 82, 0.25);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.2rem, 16vw, 8rem);
+  --names-lh: 0.9;
+  --names-track: 0.02em;
+  --sc-1: #b9ccdb;
+  --sc-2: #f4f9fc;
+  --sc-ink: rgba(43, 59, 82, 0.65);
+  --sc-font: 'Italiana', serif;
+  font-weight: 300;
+}
+
+[data-theme='hunza'] .h2 {
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+[data-theme='hunza'] .eyebrow {
+  color: #5f8fb0;
+  font-weight: 500;
+}
+[data-theme='hunza'] .btn {
+  border-width: 1px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+[data-theme='hunza'] .btn-solid {
+  background: #d9667a;
+  border-color: #d9667a;
+}
+[data-theme='hunza'] .btn-gold {
+  background: #2b3b52;
+  border-color: #2b3b52;
+  color: #fff;
+  box-shadow: none;
+}
+
+/* Hero */
+[data-theme='hunza'] .hero {
+  background: linear-gradient(#e7f0f6, #f6fafc 60%);
+  padding-bottom: 12rem;
+}
+.hz-hero {
+  position: absolute;
+  inset: 0;
+}
+.hz-peaks {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  width: 100%;
+  height: 300px;
+}
+.hz-br {
+  position: absolute;
+  top: -1.2rem;
+  scale: 0.8;
+  animation: hz-sway 7s ease-in-out infinite;
+  transform-origin: top left;
+}
+.hz-br1 {
+  inset-inline-start: -2.4rem;
+}
+.hz-br2 {
+  inset-inline-end: -2.4rem;
+  animation-delay: -3s;
+}
+@keyframes hz-sway {
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+[data-theme='hunza'] .hero-names .n {
+  color: #2b3b52;
+  font-weight: 400;
+}
+[data-theme='hunza'] .hero-names .n2 {
+  color: #d9667a;
+}
+[data-theme='hunza'] .hero-names .amp {
+  font-family: var(--f-d);
+  color: #5f8fb0;
+  font-size: 1.6rem;
+}
+[data-theme='hunza'] .hero-bism {
+  color: #5f8fb0;
+}
+[data-theme='hunza'] .hero-kicker {
+  font-weight: 500;
+  color: #66788f;
+}
+[data-theme='hunza'] .hero-invite {
+  font-style: normal;
+  font-family: var(--f-b);
+  font-weight: 300;
+}
+[data-theme='hunza'] .hero-cue {
+  background: #fff;
+  border: 1px solid #9db6cb;
+}
+[data-theme='hunza'] .scratch-sec {
+  background: linear-gradient(#e3edf4, #f6fafc);
+}
+[data-theme='hunza'] .sc {
+  border: 10px solid #fff;
+  outline: 1px solid #9db6cb;
+  border-radius: 2px;
+  box-shadow: var(--shadow);
+}
+[data-theme='hunza'] .dc-day {
+  font-weight: 400;
+  color: #d9667a;
+}
+[data-theme='hunza'] .ev {
+  box-shadow: none;
+  border: 1px solid rgba(43, 59, 82, 0.18);
+  border-top: 3px solid var(--fn);
+}
+[data-theme='hunza'] .ev-date {
+  background: transparent;
+  color: var(--fn);
+  padding-bottom: 0;
+}
+[data-theme='hunza'] .ev-day {
+  font-weight: 400;
+}
+[data-theme='hunza'] .family,
+[data-theme='hunza'] .tick-u,
+[data-theme='hunza'] .contacts li {
+  box-shadow: none;
+}
+[data-theme='hunza'] .tick-u {
+  border-radius: 100px 100px 4px 4px;
+}
+[data-theme='hunza'] .tick-n {
+  font-family: var(--f-d);
+  font-weight: 400;
+}
+[data-theme='hunza'] .foot {
+  background: #2b3b52;
+  --muted: #cbd9e6;
+  --ink: #f6fafc;
+  color: #f6fafc;
+}
+[data-theme='hunza'] .foot-tag {
+  color: #f7b9c5;
+}
+
+/* ---- Entrance: the mist lifts ---- */
+[data-theme='hunza'] .ent {
+  --ent-ink: #2b3b52;
+  --ent-bg: #f6fafc;
+  background: linear-gradient(#cfe0ec, #f6fafc);
+}
+[data-theme='hunza'] .ent-a {
+  background: linear-gradient(#f4f9fc 40%, rgba(244, 249, 252, 0.7));
+  filter: blur(2px);
+}
+.hz-mist {
+  position: absolute;
+  inset: 0;
+}
+.hz-mist .hz-peaks {
+  height: 52%;
+}
+.hz-sun {
+  position: absolute;
+  top: 12%;
+  inset-inline-end: 14%;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe6b8, rgba(255, 230, 184, 0) 70%);
+}
+[data-theme='hunza'] .ent-ui {
+  z-index: 3;
+}
+[data-theme='hunza'] .ent-names {
+  color: #2b3b52;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+[data-theme='hunza'] .ent-btn {
+  background: #fff;
+  color: #2b3b52;
+  border: 1px solid #5f8fb0;
+  box-shadow: 0 10px 30px -10px rgba(43, 59, 82, 0.35);
+  font-weight: 500;
+}
+[data-theme='hunza'] .ent-hint {
+  color: #66788f;
+}

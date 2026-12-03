@@ -1,0 +1,280 @@
+/* Lollywood Poster. Hand-painted cinema banner: red, yellow, black, sunburst rays. */
+.tw[data-theme='lollywood'] {
+  --bg: #fff0c9;
+  --bg-2: #ffd98a;
+  --ink: #1b1b1b;
+  --muted: #4a3b2a;
+  --accent: #d62828;
+  --on-accent: #fff;
+  --accent-2: #fcbf49;
+  --accent-3: #003049;
+  --card: #fffaf0;
+  --card-ink: #1b1b1b;
+  --card-muted: #4a3b2a;
+  --card-accent: #b01818;
+  --line: #1b1b1b;
+  --radius: 2px;
+  --btn-radius: 2px;
+  --on-accent-2: #1b1b1b;
+  --shadow: 6px 6px 0 #1b1b1b;
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), Impact, sans-serif;
+  --names-size: clamp(3.4rem, 17vw, 8.6rem);
+  --names-lh: 0.92;
+  --names-case: uppercase;
+  --sc-1: #b02020;
+  --sc-2: #ff7a59;
+  --sc-ink: rgba(255, 240, 201, 0.9);
+  --sc-font: 'Alfa Slab One', serif;
+  background: var(--bg) var(--pat-a);
+  background-size: 60px 60px;
+  font-size: 1.05rem;
+}
+
+[data-theme='lollywood'] .h2 {
+  text-transform: uppercase;
+  color: #d62828;
+  text-shadow: 3px 3px 0 #1b1b1b;
+  -webkit-text-stroke: 1px #1b1b1b;
+}
+[data-theme='lollywood'] .btn {
+  border: 3px solid #1b1b1b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  box-shadow: 4px 4px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .btn-solid {
+  background: #d62828;
+  border-color: #1b1b1b;
+}
+[data-theme='lollywood'] .btn-gold {
+  background: #fcbf49;
+  border-color: #1b1b1b;
+  color: #1b1b1b;
+}
+[data-theme='lollywood'] .btn-link {
+  box-shadow: none;
+  border: 0;
+}
+
+/* Hero poster */
+[data-theme='lollywood'] .hero {
+  background: #d62828;
+  --ink: #fff0c9;
+  --muted: #ffe3a0;
+  color: #fff0c9;
+}
+.lw-rays {
+  position: absolute;
+  inset: -50%;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, #e63a2a 0 7deg, #b01818 7deg 14deg);
+  animation: lw-spin 90s linear infinite;
+}
+@keyframes lw-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+[data-theme='lollywood'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgba(252, 191, 73, 0.55), transparent 60%);
+  z-index: 0;
+}
+[data-theme='lollywood'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 44px;
+  background: var(--pat-b) repeat-x 0 0 / 36px 44px;
+  z-index: 1;
+}
+[data-theme='lollywood'] .hero-body {
+  padding-bottom: 3rem;
+}
+[data-theme='lollywood'] .hero-names .n {
+  color: #fcbf49;
+  -webkit-text-stroke: 3px #1b1b1b;
+  paint-order: stroke fill;
+  text-shadow: 3px 3px 0 #1b1b1b, 6px 6px 0 #1b1b1b, 9px 9px 0 #1b1b1b;
+  transform: rotate(-3deg);
+  transform-origin: left;
+}
+[data-theme='lollywood'] .hero-names .n2 {
+  color: #fff0c9;
+  transform: rotate(-3deg) translateX(1.4rem);
+}
+[data-theme='lollywood'] .hero-names .n [lang='ur'] {
+  -webkit-text-stroke: 0;
+  text-shadow: 3px 3px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .hero-names .amp {
+  background: #fcbf49;
+  color: #1b1b1b;
+  border: 3px solid #1b1b1b;
+  padding: 0 0.7rem;
+  font-family: var(--f-d);
+  transform: rotate(-8deg);
+  box-shadow: 3px 3px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .hero-kicker {
+  background: #1b1b1b;
+  color: #fcbf49;
+  padding: 0.3rem 0.9rem;
+  letter-spacing: 0.2em;
+  font-family: var(--f-d);
+}
+[data-theme='lollywood'] .hero-invite {
+  font-family: var(--f-b);
+  font-style: normal;
+  font-weight: 500;
+  color: #fff0c9;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  max-width: 30rem;
+  text-shadow: 2px 2px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .hero-city {
+  color: #fcbf49;
+  text-shadow: 2px 2px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .hero-bism {
+  color: #fff0c9;
+  text-shadow: 2px 2px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .hero-cue {
+  background: #fcbf49;
+  color: #1b1b1b;
+  border: 3px solid #1b1b1b;
+  border-radius: 2px;
+  box-shadow: 4px 4px 0 #1b1b1b;
+}
+
+[data-theme='lollywood'] .scratch-sec {
+  background: #003049;
+}
+[data-theme='lollywood'] .scratch-sec .h2 {
+  color: #fcbf49;
+  text-shadow: 3px 3px 0 #000;
+  -webkit-text-stroke: 0;
+}
+[data-theme='lollywood'] .scratch-sec .sc-hint,
+[data-theme='lollywood'] .scratch-sec .btn-link {
+  color: #fff0c9;
+}
+[data-theme='lollywood'] .sc {
+  border: 6px solid #fcbf49;
+  outline: 3px solid #1b1b1b;
+  border-radius: 2px;
+  background: #fffaf0;
+}
+[data-theme='lollywood'] .dc-day {
+  text-shadow: 3px 3px 0 #fcbf49;
+}
+[data-theme='lollywood'] .ev,
+[data-theme='lollywood'] .family,
+[data-theme='lollywood'] .tick-u,
+[data-theme='lollywood'] .g-panel,
+[data-theme='lollywood'] .rsvp-box,
+[data-theme='lollywood'] .contacts li {
+  border: 3px solid #1b1b1b;
+  box-shadow: 6px 6px 0 #1b1b1b;
+}
+[data-theme='lollywood'] .ev-date {
+  border-inline-end: 3px dashed #fff;
+}
+[data-theme='lollywood'] .tick-n {
+  font-family: var(--f-d);
+}
+[data-theme='lollywood'] .foot {
+  background: #1b1b1b var(--pat-b) repeat-x top / 36px 44px;
+  padding-top: 5.5rem;
+  --muted: #ffe3a0;
+  --ink: #fff0c9;
+  color: #fff0c9;
+}
+[data-theme='lollywood'] .foot-tag {
+  color: #fcbf49;
+}
+
+/* ---- Entrance: clapperboard ---- */
+[data-theme='lollywood'] .ent {
+  --ent-bg: #111;
+  --ent-ink: #fff0c9;
+  background: radial-gradient(circle at 50% 30%, #3a0d0d, #0d0d0d 70%);
+}
+.lw-clap {
+  width: min(86vw, 420px);
+  transform: translateY(-14svh);
+  font-family: var(--f-d);
+}
+.lw-arm {
+  height: 54px;
+  display: flex;
+  background: #1b1b1b;
+  border: 4px solid #fff0c9;
+  transform-origin: 0 100%;
+  transform: rotate(-22deg);
+  transition: transform 0.12s cubic-bezier(0.5, 0, 1, 1);
+  overflow: hidden;
+  gap: 0;
+}
+.lw-arm i {
+  flex: 1;
+  background: repeating-linear-gradient(115deg, #fff0c9 0 14px, #1b1b1b 14px 28px);
+}
+.lw-board {
+  background: #1b1b1b;
+  border: 4px solid #fff0c9;
+  border-top: 0;
+  padding: 1rem 1.1rem 1.3rem;
+  color: #fff0c9;
+  display: grid;
+  gap: 0.5rem;
+  min-height: 150px;
+  font-size: 1rem;
+}
+.lw-board p {
+  border-bottom: 2px solid rgba(255, 240, 201, 0.35);
+  padding-bottom: 0.3rem;
+  letter-spacing: 0.08em;
+}
+.lw-board b {
+  color: #fcbf49;
+}
+.lw-board [lang='ur'] {
+  line-height: 1.8;
+}
+[data-theme='lollywood'] .ent[data-phase='opening'] .lw-arm {
+  transform: rotate(0);
+}
+[data-theme='lollywood'] .ent[data-phase='opening'] .ent-art {
+  transition-delay: 0.3s;
+}
+[data-theme='lollywood'] .ent-ui {
+  align-self: end;
+  margin-bottom: 8svh;
+}
+[data-theme='lollywood'] .ent-names {
+  font-family: var(--f-n);
+  color: #fcbf49;
+  text-transform: uppercase;
+  font-size: clamp(2rem, 9vw, 3.2rem);
+  text-shadow: 3px 3px 0 #d62828;
+}
+[data-theme='lollywood'] .ent-btn {
+  background: #d62828;
+  color: #fff0c9;
+  border: 3px solid #fff0c9;
+  font-family: var(--f-d);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 2px;
+  font-size: 1.2rem;
+}
+[data-theme='lollywood'] .ent-hint {
+  color: #fff0c9;
+}

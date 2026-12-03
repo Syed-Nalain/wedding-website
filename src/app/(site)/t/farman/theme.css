@@ -1,0 +1,231 @@
+/* Shahi Farman. A Mughal court decree: maroon, parchment, burnished gold. */
+.tw[data-theme='farman'] {
+  --bg: #3a0b17;
+  --bg-2: #2a0610;
+  --ink: #f4e6c8;
+  --muted: #d6c19b;
+  --accent: #e0b955;
+  --on-accent: #2a0610;
+  --accent-2: #b9892b;
+  --accent-3: #1c5e4b;
+  --card: #f5e8cb;
+  --card-ink: #3a1a10;
+  --card-muted: #6b4a38;
+  --card-accent: #7a1c33;
+  --field: #fffaf0;
+  --field-ink: #3a1a10;
+  --line: rgba(224, 185, 85, 0.35);
+  --radius: 4px;
+  --btn-radius: 2px;
+  --shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+  --f-d: var(--tf-d), 'Times New Roman', serif;
+  --f-n: var(--tf-n), var(--tf-d), serif;
+  --f-b: var(--tf-b), Georgia, serif;
+  --names-size: clamp(2.6rem, 12vw, 5.6rem);
+  --names-case: none;
+  --names-lh: 1.12;
+  --ent-bg: #2a0610;
+  --ent-ink: #e0b955;
+  --sc-1: #b9892b;
+  --sc-2: #f6df9a;
+  --sc-ink: rgba(58, 11, 23, 0.7);
+  --sc-font: 'Cinzel', serif;
+  font-size: 1.08rem;
+  background-image: var(--pat-a);
+  background-size: 64px 64px;
+}
+
+[data-theme='farman'] .hero-names .n {
+  background: linear-gradient(100deg, #a9792a, #f1d98f 30%, #c9a14a 55%, #fff3c4 70%, #b98a2c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-theme='farman'] .hero-names .n [lang='ur'] {
+  color: #f1d98f;
+  -webkit-text-fill-color: #f1d98f;
+}
+[data-theme='farman'] .hero::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 14px;
+  background: var(--pat-b) repeat-x center / 40px 14px;
+  opacity: 0.8;
+  z-index: 1;
+}
+[data-theme='farman'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 14px;
+  background: var(--pat-b) repeat-x center / 40px 14px;
+  opacity: 0.8;
+  z-index: 1;
+}
+[data-theme='farman'] .hero-bism {
+  color: #e0b955;
+}
+[data-theme='farman'] .hero-cue {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+[data-theme='farman'] .scratch-sec {
+  background: #2a0610 var(--pat-a);
+  background-size: 64px 64px;
+}
+[data-theme='farman'] .h2 {
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+[data-theme='farman'] .sc {
+  border: 6px double #b9892b;
+  background: #f5e8cb;
+}
+[data-theme='farman'] .tick-u {
+  background: #2a0610;
+  color: var(--ink);
+  border: 1px solid var(--accent-2);
+}
+[data-theme='farman'] .ev-date {
+  background: #2a0610;
+  color: var(--accent);
+  border-bottom: 3px double var(--accent-2);
+}
+[data-theme='farman'] .ev {
+  border: 1px solid #b9892b;
+}
+[data-theme='farman'] .ev-actions .btn-solid {
+  color: #fff;
+}
+[data-theme='farman'] .foot {
+  background: #2a0610;
+}
+[data-theme='farman'] .btn-solid {
+  color: var(--on-accent);
+}
+[data-theme='farman'] .rsvp-box .btn-gold {
+  color: #2a0610;
+}
+
+/* ---- Entrance: the scroll ---- */
+[data-theme='farman'] .ent {
+  background: radial-gradient(ellipse at 50% 40%, #4b0f20, #1c040a 75%);
+}
+[data-theme='farman'] .ent-art {
+  place-items: center;
+}
+.fm-scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(92vw, 540px);
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.55));
+}
+.fm-roll {
+  display: block;
+  width: 100%;
+  height: 30px;
+  border-radius: 15px;
+  background: linear-gradient(#6b4614, #f0d487 28%, #b88a30 55%, #5d3c0e);
+  position: relative;
+  z-index: 2;
+}
+.fm-roll::before,
+.fm-roll::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 14px;
+  border-radius: 7px;
+  background: linear-gradient(90deg, #5d3c0e, #e6c670 50%, #5d3c0e);
+}
+.fm-roll::before {
+  inset-inline-start: -6px;
+}
+.fm-roll::after {
+  inset-inline-end: -6px;
+}
+.fm-sheet {
+  width: calc(100% - 28px);
+  height: calc(var(--p, 0) * min(66svh, 480px));
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(120, 70, 20, 0.25), transparent 12%, transparent 88%, rgba(120, 70, 20, 0.25)),
+    #f1e1bd;
+  color: #3a1a10;
+}
+.fm-in {
+  min-height: min(66svh, 480px);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.8rem;
+  padding: 1.5rem 1.8rem;
+  text-align: center;
+  border-block: 0;
+}
+.fm-bism {
+  font-size: 1.6rem;
+  color: #7a1c33;
+}
+.fm-title {
+  font-family: var(--tf-n), serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #3a0b17;
+}
+.fm-title [lang='ur'] {
+  font-size: 1.5rem;
+}
+.fm-rule {
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #b9892b, transparent);
+}
+.fm-line {
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.fm-line [lang='ur'] {
+  font-size: 1.1rem;
+}
+.fm-star {
+  color: #b9892b;
+  font-size: 1.6rem;
+}
+
+[data-theme='farman'] .ent-ui {
+  align-self: end;
+  margin-bottom: 8svh;
+  opacity: calc(1 - var(--p) * 2.4);
+  transition: none;
+}
+[data-theme='farman'] .ent-names {
+  color: #e0b955;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+[data-theme='farman'] .ent[data-phase='opening'] .ent-ui {
+  opacity: 0;
+}
+[data-theme='farman'] .ent[data-phase='opening'] .fm-scroll {
+  animation: fm-away 1s 0.5s ease-in forwards;
+}
+@keyframes fm-away {
+  to {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+[data-theme='farman'] .ent-btn {
+  background: #e0b955;
+  color: #2a0610;
+  border-radius: 2px;
+}
+[data-theme='farman'] .ent-hint {
+  color: #e0b955;
+}

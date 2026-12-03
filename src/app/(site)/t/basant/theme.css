@@ -1,0 +1,237 @@
+/* Basant Patang. Spring sky, kites, old Lahore rooftops. */
+.tw[data-theme='basant'] {
+  --bg: #d9f1ff;
+  --bg-2: #bfe7ff;
+  --ink: #12315c;
+  --muted: #3d5a85;
+  --accent: #ff4f81;
+  --on-accent: #fff;
+  --accent-2: #ffb703;
+  --accent-3: #2a9d8f;
+  --card: #fff;
+  --card-ink: #12315c;
+  --card-muted: #3d5a85;
+  --card-accent: #e0215a;
+  --line: rgba(18, 49, 92, 0.25);
+  --radius: 24px;
+  --shadow: 0 10px 0 rgba(18, 49, 92, 0.12);
+  --f-d: var(--tf-d), system-ui, sans-serif;
+  --f-n: var(--tf-n), cursive;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.4rem, 17vw, 7rem);
+  --names-lh: 1.1;
+  --sc-1: #9fb7cf;
+  --sc-2: #f4fbff;
+  --sc-ink: rgba(18, 49, 92, 0.7);
+  --sc-font: 'Baloo 2', sans-serif;
+  background: linear-gradient(#8fd3ff, #d9f1ff 60%, #fff5d6);
+  background-attachment: fixed;
+}
+
+[data-theme='basant'] .sec:not(.scratch-sec) {
+  background-image: var(--pat-a);
+  background-size: 200px 120px;
+}
+[data-theme='basant'] .h2 {
+  font-weight: 700;
+}
+[data-theme='basant'] .btn {
+  border-width: 3px;
+}
+[data-theme='basant'] .btn-solid {
+  background: #ff4f81;
+  border-color: #ff4f81;
+}
+
+/* Hero: split sky with kites and rooftops */
+[data-theme='basant'] .hero-art {
+  overflow: hidden;
+}
+.bs-field {
+  position: absolute;
+  inset: 0;
+}
+.bs-field > span {
+  position: absolute;
+  animation: bs-sway 6s ease-in-out infinite;
+}
+.bs-field .k1 {
+  top: 10%;
+  inset-inline-start: 6%;
+}
+.bs-field .k2 {
+  top: 22%;
+  inset-inline-end: 8%;
+  animation-delay: -2s;
+}
+.bs-field .k3 {
+  top: 70%;
+  inset-inline-start: 72%;
+  animation-delay: -4s;
+}
+.bs-field .k4 {
+  top: 72%;
+  inset-inline-start: 4%;
+  animation-delay: -1s;
+}
+@keyframes bs-sway {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-8deg);
+  }
+  50% {
+    transform: translate(10px, -16px) rotate(8deg);
+  }
+}
+.bs-roofs {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  width: 100%;
+  height: 210px;
+}
+[data-theme='basant'] .hero {
+  padding-bottom: 12rem;
+  background: linear-gradient(#5bbcff, #bfe7ff 55%, #ffe9a8 100%);
+}
+[data-theme='basant'] .hero-names .n {
+  color: #ff4f81;
+  text-shadow: 3px 3px 0 #fff, 5px 5px 0 rgba(18, 49, 92, 0.2);
+}
+[data-theme='basant'] .hero-names .n2 {
+  color: #1d6fb8;
+}
+[data-theme='basant'] .hero-names .amp {
+  color: #12315c;
+  font-weight: 700;
+}
+[data-theme='basant'] .hero-kicker {
+  font-family: var(--f-d);
+  color: #12315c;
+  text-transform: none;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  background: #fff;
+  padding: 0.2rem 1rem;
+  border-radius: 99px;
+}
+[data-theme='basant'] .hero-invite {
+  font-style: normal;
+  font-family: var(--f-b);
+  font-weight: 600;
+  max-width: 26rem;
+  color: #12315c;
+}
+[data-theme='basant'] .hero-bism {
+  color: #b86e00;
+}
+[data-theme='basant'] .hero-cue {
+  background: #ffb703;
+  border-color: #ffb703;
+  color: #12315c;
+}
+
+[data-theme='basant'] .scratch-sec {
+  background: #fff5d6;
+}
+[data-theme='basant'] .sc {
+  border: 5px solid #fff;
+  box-shadow: 0 10px 0 rgba(18, 49, 92, 0.15), 0 0 0 2px #12315c;
+  background: #fff;
+  border-radius: 40px;
+}
+[data-theme='basant'] .ev {
+  border: 0;
+  border-radius: 28px;
+  box-shadow: 0 10px 0 rgba(18, 49, 92, 0.12);
+}
+[data-theme='basant'] .ev-date {
+  border-radius: 28px 28px 0 0;
+}
+[data-theme='basant'] .family {
+  border: 0;
+  border-radius: 28px;
+  box-shadow: 0 8px 0 rgba(18, 49, 92, 0.1);
+}
+[data-theme='basant'] .tick-u {
+  border: 0;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  align-content: center;
+  padding: 0;
+  box-shadow: 0 6px 0 rgba(18, 49, 92, 0.12);
+}
+[data-theme='basant'] .foot {
+  background: #12315c;
+  --muted: #cfe3f7;
+  --ink: #fff;
+  color: #fff;
+}
+[data-theme='basant'] .foot-tag {
+  color: #ffb703;
+}
+
+/* ---- Entrance: pull the kite up ---- */
+[data-theme='basant'] .ent {
+  --ent-bg: #5bbcff;
+  --ent-ink: #12315c;
+  background: linear-gradient(#3aa6f5, #bfe7ff 70%, #ffe9a8);
+}
+.bs-sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.bs-cloud {
+  position: absolute;
+  inset: 0;
+  background: var(--pat-a);
+  background-size: 260px 156px;
+  opacity: 0.9;
+  transform: translateY(calc(var(--p, 0) * 120px));
+}
+.bs-sky .bs-roofs {
+  height: 190px;
+  transform: translateY(calc(var(--p, 0) * 190px));
+}
+.bs-kite {
+  position: absolute;
+  left: 50%;
+  bottom: 170px;
+  margin-left: -75px;
+  transform: translateY(calc(var(--p, 0) * -62svh)) rotate(calc(var(--p, 0) * 18deg - 6deg));
+  transform-origin: 50% 100%;
+}
+.bs-string {
+  position: absolute;
+  left: 50%;
+  bottom: 170px;
+  width: 4px;
+  margin-left: -2px;
+  height: calc(var(--p, 0) * 62svh + 40px);
+  opacity: 0.7;
+}
+[data-theme='basant'] .ent-ui {
+  align-self: start;
+  margin-top: 9svh;
+  opacity: calc(1 - var(--p, 0) * 1.6);
+  transition: none;
+}
+[data-theme='basant'] .ent-names {
+  font-family: var(--f-n);
+  color: #ff4f81;
+  text-shadow: 3px 3px 0 #fff;
+  font-size: clamp(2.6rem, 12vw, 4.4rem);
+}
+[data-theme='basant'] .ent-btn {
+  background: #ffb703;
+  color: #12315c;
+  border-color: #fff;
+}
+[data-theme='basant'] .ent-hint {
+  color: #12315c;
+  font-weight: 700;
+}
+[data-theme='basant'] .ent[data-phase='opening'] .bs-kite {
+  transition: transform 1.2s ease-in;
+  transform: translateY(-120svh) rotate(20deg);
+}

@@ -1,0 +1,193 @@
+/* Wazir Khan. Kashi-kari tilework: cobalt, turquoise and saffron on lime plaster. */
+.tw[data-theme='wazir'] {
+  --bg: #f7f0df;
+  --bg-2: #efe3c6;
+  --ink: #0e2455;
+  --muted: #4a5a86;
+  --accent: #1b3f8f;
+  --on-accent: #fff;
+  --accent-2: #f2b632;
+  --accent-3: #1d9aa5;
+  --card: #fffaf0;
+  --card-ink: #0e2455;
+  --card-muted: #4a5a86;
+  --card-accent: #1b3f8f;
+  --line: rgba(27, 63, 143, 0.28);
+  --radius: 22px 22px 6px 6px;
+  --btn-radius: 10px;
+  --shadow: 0 14px 34px rgba(14, 36, 85, 0.2);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.2rem, 15vw, 6.6rem);
+  --names-weight: 700;
+  --sc-1: #1b3f8f;
+  --sc-2: #3a74d0;
+  --sc-ink: rgba(255, 255, 255, 0.85);
+  --sc-font: 'Amiri', serif;
+  background: var(--bg) var(--pat-b);
+  background-size: 60px 60px;
+}
+
+/* Tile bands top and bottom of the hero */
+[data-theme='wazir'] .hero {
+  background: linear-gradient(180deg, transparent 20%, rgba(247, 240, 223, 0.92) 55%);
+}
+[data-theme='wazir'] .hero::before,
+[data-theme='wazir'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  height: 60px;
+  background: var(--pat-a);
+  background-size: 60px 60px;
+  z-index: 1;
+  border-block: 4px solid #f2b632;
+}
+[data-theme='wazir'] .hero::before {
+  top: 0;
+}
+[data-theme='wazir'] .hero::after {
+  bottom: 0;
+}
+[data-theme='wazir'] .hero-art {
+  opacity: 0.9;
+}
+[data-theme='wazir'] .hero-names .n {
+  color: #1b3f8f;
+  font-style: italic;
+}
+[data-theme='wazir'] .hero-names .n2 {
+  color: #14707a;
+}
+[data-theme='wazir'] .hero-bism {
+  color: #1b3f8f;
+}
+[data-theme='wazir'] .hero-cue {
+  background: #1b3f8f;
+  color: #fff;
+  border-color: #1b3f8f;
+}
+[data-theme='wazir'] .hero-body {
+  padding-block: 2rem;
+}
+[data-theme='wazir'] .h2 {
+  color: #1b3f8f;
+}
+[data-theme='wazir'] .scratch-sec {
+  background: var(--pat-a);
+  background-size: 60px 60px;
+  position: relative;
+}
+[data-theme='wazir'] .scratch-sec::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 36, 85, 0.62);
+}
+[data-theme='wazir'] .scratch-sec .wrap {
+  position: relative;
+}
+[data-theme='wazir'] .scratch-sec .h2,
+[data-theme='wazir'] .scratch-sec .sc-hint {
+  color: #fff4d6;
+}
+[data-theme='wazir'] .scratch-sec .btn-link {
+  color: #fff4d6;
+}
+[data-theme='wazir'] .sc {
+  border: 5px solid #f2b632;
+  border-radius: 140px 140px 8px 8px;
+  aspect-ratio: 4 / 4.2;
+}
+[data-theme='wazir'] .sc-under {
+  padding-top: 2.4rem;
+}
+[data-theme='wazir'] .ev {
+  border: 2px solid #1b3f8f;
+  border-radius: 6px 26px 6px 26px;
+}
+[data-theme='wazir'] .ev-date {
+  background: #1b3f8f;
+  background-image: var(--pat-a);
+  background-size: 60px 60px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+[data-theme='wazir'] .family {
+  border-radius: 90px 90px 8px 8px;
+  padding-top: 2rem;
+  border: 2px solid #1b3f8f;
+}
+[data-theme='wazir'] .tick-u {
+  border-radius: 60px 60px 8px 8px;
+  border: 2px solid #1b3f8f;
+  background: #fffaf0;
+}
+[data-theme='wazir'] .btn-gold {
+  color: #0e2455;
+}
+[data-theme='wazir'] .foot {
+  background: #1b3f8f var(--pat-a);
+  background-size: 60px 60px;
+  position: relative;
+  color: #fff4d6;
+  --muted: #fff4d6;
+  --ink: #fff4d6;
+}
+[data-theme='wazir'] .foot-tag,
+[data-theme='wazir'] .foot-names {
+  color: #fff4d6;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+[data-theme='wazir'] .foot .contacts li {
+  background: #fffaf0;
+}
+
+/* ---- Entrance: tiled doors with an arch plate ---- */
+[data-theme='wazir'] .ent {
+  --ent-bg: #0e2455;
+  --ent-ink: #0e2455;
+}
+[data-theme='wazir'] .ent-a,
+[data-theme='wazir'] .ent-b {
+  background: var(--pat-a);
+  background-size: 60px 60px;
+  box-shadow: inset 0 0 0 4px #f2b632, inset 0 0 60px rgba(0, 0, 0, 0.5);
+}
+[data-theme='wazir'] .ent-b {
+  background-position: 30px 0;
+}
+.wk-seam {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: 50%;
+  width: 10px;
+  margin-inline-start: -5px;
+  background: linear-gradient(90deg, #8a6212, #f2b632, #8a6212);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.4s;
+}
+[data-theme='wazir'] .ent[data-phase='opening'] .wk-seam {
+  opacity: 0;
+}
+[data-theme='wazir'] .ent-ui {
+  background: #f7f0df;
+  border: 5px double #1b3f8f;
+  border-radius: 140px 140px 14px 14px;
+  padding: 3.4rem 2.2rem 2rem;
+  min-width: min(84vw, 340px);
+  box-shadow: 0 0 0 5px #f2b632, 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+[data-theme='wazir'] .ent-names {
+  color: #1b3f8f;
+  font-style: italic;
+}
+[data-theme='wazir'] .ent-btn {
+  background: #1b3f8f;
+  color: #fff;
+  border-color: #f2b632;
+  border-radius: 10px;
+}
+[data-theme='wazir'] .ent-hint {
+  color: #0e2455;
+}

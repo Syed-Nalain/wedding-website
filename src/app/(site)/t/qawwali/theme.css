@@ -1,0 +1,152 @@
+/* Qawwali Night. Deep indigo, saffron light, a slowly turning star. */
+.tw[data-theme='qawwali'] {
+  --bg: #170d36;
+  --bg-2: #0f0825;
+  --ink: #f6ecd8;
+  --muted: #c3b5df;
+  --accent: #f4a024;
+  --on-accent: #170d36;
+  --accent-2: #8a5cff;
+  --accent-3: #1fb6a6;
+  --card: #21134a;
+  --card-ink: #f6ecd8;
+  --card-muted: #c3b5df;
+  --card-accent: #ffc566;
+  --field: #140a2e;
+  --field-ink: #f6ecd8;
+  --line: rgba(244, 160, 36, 0.35);
+  --radius: 14px;
+  --on-accent-2: #fff;
+  --shadow: 0 18px 50px rgba(5, 2, 20, 0.6);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), Georgia, serif;
+  --names-size: clamp(3.2rem, 15vw, 6.8rem);
+  --sc-1: #f4a024;
+  --sc-2: #ffe0a0;
+  --sc-ink: rgba(23, 13, 54, 0.75);
+  --sc-font: 'Philosopher', serif;
+  background: var(--bg) var(--pat-a);
+  background-size: 80px 80px;
+}
+
+[data-theme='qawwali'] .h2 {
+  font-style: italic;
+  color: #ffc566;
+}
+[data-theme='qawwali'] .btn-solid {
+  background: #f4a024;
+  border-color: #f4a024;
+}
+[data-theme='qawwali'] .btn-gold {
+  background: #8a5cff;
+  border-color: #8a5cff;
+  color: #fff;
+  box-shadow: 0 6px 0 #4d2bb0;
+}
+.qw-hero {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.qw-whirl {
+  --w: min(140vw, 900px);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--w);
+  height: var(--w);
+  margin-left: calc(var(--w) / -2);
+  margin-top: calc(var(--w) / -2);
+  max-width: none;
+  animation: qw-spin 70s linear infinite;
+}
+.qw-whirl.slow {
+  animation-duration: 120s;
+  opacity: 0.85;
+}
+@keyframes qw-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+[data-theme='qawwali'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 46%, rgba(23, 13, 54, 0.82) 18%, rgba(23, 13, 54, 0.15) 70%);
+  z-index: 0;
+}
+[data-theme='qawwali'] .hero-names .n {
+  font-style: italic;
+  color: #ffc566;
+  text-shadow: 0 0 30px rgba(244, 160, 36, 0.55);
+}
+[data-theme='qawwali'] .hero-names .n2 {
+  color: #c9b1ff;
+  text-shadow: 0 0 30px rgba(138, 92, 255, 0.6);
+}
+[data-theme='qawwali'] .hero-names .amp {
+  color: #1fb6a6;
+  font-style: italic;
+}
+[data-theme='qawwali'] .hero-bism {
+  color: #ffc566;
+}
+[data-theme='qawwali'] .hero-cue {
+  border-color: #f4a024;
+  color: #ffc566;
+}
+[data-theme='qawwali'] .scratch-sec {
+  background: #0f0825 var(--pat-a);
+  background-size: 80px 80px;
+}
+[data-theme='qawwali'] .sc {
+  border: 2px solid #f4a024;
+  box-shadow: 0 0 0 6px #170d36, 0 0 0 7px #8a5cff, 0 0 60px rgba(244, 160, 36, 0.3);
+  background: #21134a;
+}
+[data-theme='qawwali'] .ev,
+[data-theme='qawwali'] .family,
+[data-theme='qawwali'] .tick-u,
+[data-theme='qawwali'] .g-panel,
+[data-theme='qawwali'] .rsvp-box {
+  border: 1px solid rgba(244, 160, 36, 0.45);
+  background: linear-gradient(160deg, rgba(138, 92, 255, 0.18), transparent 60%), #21134a;
+}
+[data-theme='qawwali'] .ev-date {
+  background: linear-gradient(90deg, #4d2bb0, var(--fn));
+}
+[data-theme='qawwali'] .foot {
+  background: #0f0825;
+}
+
+/* ---- Entrance: the whirl ---- */
+[data-theme='qawwali'] .ent {
+  --ent-bg: #0f0825;
+  background: radial-gradient(circle at 50% 45%, #2c1766, #0f0825 70%);
+}
+[data-theme='qawwali'] .ent-art .qw-whirl {
+  --w: min(150vw, 150svh);
+  animation-duration: 40s;
+}
+[data-theme='qawwali'] .ent[data-phase='opening'] .qw-whirl {
+  animation: qw-spin 1.2s ease-in forwards;
+}
+[data-theme='qawwali'] .ent-ui {
+  background: rgba(15, 8, 37, 0.74);
+  border: 1px solid rgba(244, 160, 36, 0.6);
+  border-radius: 18px;
+  padding: 1.5rem 2rem;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+[data-theme='qawwali'] .ent-names {
+  font-style: italic;
+  color: #ffc566;
+}
+[data-theme='qawwali'] .ent-btn {
+  background: #f4a024;
+  color: #170d36;
+  border-color: #ffe0a0;
+}

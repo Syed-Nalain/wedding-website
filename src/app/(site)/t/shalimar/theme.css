@@ -1,0 +1,170 @@
+/* Shalimar Baagh. Cypress green, marble ivory, running water. */
+.tw[data-theme='shalimar'] {
+  --bg: #0b2e24;
+  --bg-2: #071f18;
+  --ink: #eef3e6;
+  --muted: #b7cdb9;
+  --accent: #7fd8c8;
+  --on-accent: #052018;
+  --accent-2: #e6c46a;
+  --accent-3: #c04a63;
+  --card: #f3f1e4;
+  --card-ink: #12362c;
+  --card-muted: #4d6b5e;
+  --card-accent: #0f7a68;
+  --field: #fffdf4;
+  --field-ink: #12362c;
+  --line: rgba(127, 216, 200, 0.3);
+  --radius: 26px;
+  --shadow: 0 16px 44px rgba(0, 0, 0, 0.4);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), cursive;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(4rem, 19vw, 8.4rem);
+  --names-lh: 0.95;
+  --sc-1: #5d7d6e;
+  --sc-2: #a9c9b5;
+  --sc-ink: rgba(5, 32, 24, 0.7);
+  --sc-font: 'Marcellus', serif;
+  background: linear-gradient(#0b2e24, #082219 40%, #0b2e24);
+}
+
+[data-theme='shalimar'] .sec:not(.scratch-sec) {
+  background-image: var(--pat-a);
+  background-size: 56px 56px;
+}
+[data-theme='shalimar'] .hero-names .n {
+  color: #f6efd4;
+  text-shadow: 0 4px 30px rgba(127, 216, 200, 0.35);
+}
+[data-theme='shalimar'] .hero-names .n2 {
+  color: #f1d58a;
+}
+[data-theme='shalimar'] .hero-names .amp {
+  font-family: var(--f-d);
+  color: #7fd8c8;
+}
+[data-theme='shalimar'] .hero-art {
+  opacity: 0.45;
+}
+[data-theme='shalimar'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 38%;
+  background: linear-gradient(transparent, rgba(127, 216, 200, 0.2));
+  z-index: 0;
+}
+[data-theme='shalimar'] .hero-kicker,
+[data-theme='shalimar'] .hero-city {
+  color: #cfe6d6;
+}
+[data-theme='shalimar'] .hero-cue {
+  border-color: #7fd8c8;
+  color: #7fd8c8;
+}
+[data-theme='shalimar'] .scratch-sec {
+  background: #071f18;
+}
+[data-theme='shalimar'] .h2 {
+  color: #f1d58a;
+  letter-spacing: 0.04em;
+}
+[data-theme='shalimar'] .sc {
+  border-radius: 28px 28px 120px 120px;
+  border: 3px solid #e6c46a;
+  background: #f3f1e4;
+}
+[data-theme='shalimar'] .family,
+[data-theme='shalimar'] .tick-u {
+  border-radius: 80px 80px 18px 18px;
+}
+[data-theme='shalimar'] .family {
+  padding-top: 1.8rem;
+}
+[data-theme='shalimar'] .ev {
+  border-radius: 28px;
+  border: 0;
+}
+[data-theme='shalimar'] .ev-date {
+  background: linear-gradient(100deg, #0f7a68, var(--fn));
+}
+[data-theme='shalimar'] .foot {
+  background: #071f18;
+}
+[data-theme='shalimar'] .btn-solid {
+  background: #7fd8c8;
+  color: #052018;
+  border-color: #7fd8c8;
+}
+[data-theme='shalimar'] .ev-actions .btn-solid {
+  background: var(--fn);
+  color: #fff;
+  border-color: var(--fn);
+}
+
+/* ---- Entrance: hold to fill the channels ---- */
+[data-theme='shalimar'] .ent {
+  --ent-bg: #061a13;
+  background: linear-gradient(#0d3a2c, #05160f);
+}
+.sh-garden {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.sh-water {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: calc(var(--p, 0) * 112%);
+  background: linear-gradient(rgba(127, 216, 200, 0.5), rgba(34, 140, 150, 0.75));
+  backdrop-filter: blur(1.5px);
+}
+.sh-water::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: -10px;
+  height: 12px;
+  background: radial-gradient(circle at 12px 12px, transparent 10px, rgba(127, 216, 200, 0.55) 11px) 0 0 / 24px 12px repeat-x;
+  animation: sh-wave 2.4s linear infinite;
+}
+@keyframes sh-wave {
+  to {
+    background-position-x: 24px;
+  }
+}
+[data-theme='shalimar'] .ent-ui {
+  align-self: start;
+  margin-top: 14svh;
+}
+[data-theme='shalimar'] .ent-names {
+  color: #f6efd4;
+  --f-n: var(--tf-n), cursive;
+  font-size: clamp(3rem, 14vw, 5.4rem);
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+}
+[data-theme='shalimar'] .ent-btn {
+  background: #e6c46a;
+  color: #052018;
+  border-color: #fff4c8;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  animation: none;
+}
+[data-theme='shalimar'] .ent-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+  transform: scaleX(var(--p));
+  background: rgba(127, 216, 200, 0.7);
+  z-index: -1;
+}
+[data-theme='shalimar'] .ent-hint {
+  color: #cfe6d6;
+}

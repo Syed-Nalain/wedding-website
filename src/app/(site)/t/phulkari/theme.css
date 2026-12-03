@@ -1,0 +1,172 @@
+/* Phulkari Bagh. Bright darning stitches on deep plum. */
+.tw[data-theme='phulkari'] {
+  --bg: #2a0f2e;
+  --bg-2: #1d0a21;
+  --ink: #fff3e0;
+  --muted: #e3c9d6;
+  --accent: #ff8a1f;
+  --on-accent: #2a0f2e;
+  --accent-2: #ffd23f;
+  --accent-3: #1fa866;
+  --card: #fff3e0;
+  --card-ink: #2a0f2e;
+  --card-muted: #6b4466;
+  --card-accent: #c4560a;
+  --field: #fffaf0;
+  --field-ink: #2a0f2e;
+  --line: rgba(255, 138, 31, 0.45);
+  --radius: 22px;
+  --on-accent-2: #2a0f2e;
+  --shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.4rem, 16vw, 7rem);
+  --names-weight: 900;
+  --sc-1: #ff8a1f;
+  --sc-2: #ffe27a;
+  --sc-ink: rgba(42, 15, 46, 0.75);
+  --sc-font: 'Fraunces', serif;
+  background: var(--bg) var(--pat-a);
+  background-size: 56px 56px;
+}
+
+[data-theme='phulkari'] .h2 {
+  font-style: italic;
+  color: #ffd23f;
+}
+[data-theme='phulkari'] .eyebrow {
+  color: #ff5fa2;
+}
+[data-theme='phulkari'] .btn-solid {
+  background: #ff8a1f;
+  border-color: #ff8a1f;
+}
+[data-theme='phulkari'] .btn-gold {
+  background: #ffd23f;
+  border-color: #ffd23f;
+  box-shadow: 0 6px 0 #b8860b;
+}
+.ph-hero {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.ph-med {
+  --w: min(125vw, 760px);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--w);
+  height: var(--w);
+  margin-left: calc(var(--w) / -2);
+  margin-top: calc(var(--w) / -2);
+  max-width: none;
+  animation: ph-turn 160s linear infinite;
+}
+@keyframes ph-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+[data-theme='phulkari'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 46%, rgba(42, 15, 46, 0.86) 20%, rgba(42, 15, 46, 0.2) 70%);
+  z-index: 0;
+}
+[data-theme='phulkari'] .hero-names .n {
+  font-style: italic;
+  color: #ffd23f;
+  text-shadow: 0 3px 0 #b34d00, 0 8px 28px rgba(0, 0, 0, 0.5);
+}
+[data-theme='phulkari'] .hero-names .n2 {
+  color: #ff8fc0;
+  text-shadow: 0 3px 0 #a3185d, 0 8px 28px rgba(0, 0, 0, 0.5);
+}
+[data-theme='phulkari'] .hero-names .amp {
+  color: #3ddc84;
+  font-style: italic;
+}
+[data-theme='phulkari'] .hero-bism {
+  color: #ffd23f;
+}
+[data-theme='phulkari'] .hero-cue {
+  border-color: #ff8a1f;
+  color: #ffd23f;
+}
+[data-theme='phulkari'] .scratch-sec {
+  background: #1d0a21 var(--pat-a);
+  background-size: 56px 56px;
+}
+[data-theme='phulkari'] .sc {
+  border: 3px dashed #ff8a1f;
+  outline: 6px solid #fff3e0;
+  outline-offset: -3px;
+}
+[data-theme='phulkari'] .ev,
+[data-theme='phulkari'] .family,
+[data-theme='phulkari'] .rsvp-box,
+[data-theme='phulkari'] .contacts li {
+  border: 3px dashed #ff8a1f;
+  outline: 4px solid #fff3e0;
+  outline-offset: -7px;
+}
+[data-theme='phulkari'] .ev-date {
+  background: linear-gradient(90deg, #c4560a, var(--fn));
+  margin: 8px 8px 0;
+}
+[data-theme='phulkari'] .tick-u {
+  border: 3px dashed #ffd23f;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  align-content: center;
+  padding: 0;
+}
+[data-theme='phulkari'] .foot {
+  background: #1d0a21;
+}
+
+/* ---- Entrance: the medallion stitches itself ---- */
+[data-theme='phulkari'] .ent {
+  --ent-bg: #1d0a21;
+  background: radial-gradient(circle at 50% 45%, #3b1442, #1d0a21 70%);
+}
+.ph-ring {
+  stroke-dasharray: 5 4;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ph-in 0.9s ease-out forwards;
+}
+@keyframes ph-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-30deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+[data-theme='phulkari'] .ent-art .ph-med {
+  --w: min(130vw, 130svh);
+  animation: ph-turn 60s linear infinite;
+}
+[data-theme='phulkari'] .ent-ui {
+  background: rgba(29, 10, 33, 0.78);
+  border: 2px dashed #ff8a1f;
+  border-radius: 28px;
+  padding: 1.4rem 1.8rem;
+}
+[data-theme='phulkari'] .ent-names {
+  font-style: italic;
+  color: #ffd23f;
+}
+[data-theme='phulkari'] .ent-btn {
+  background: #ff8a1f;
+  color: #2a0f2e;
+  border-color: #ffd23f;
+}

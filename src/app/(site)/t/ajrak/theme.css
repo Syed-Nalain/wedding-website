@@ -1,0 +1,212 @@
+/* Ajrak Night. Sindhi block print: indigo, madder red, white. */
+.tw[data-theme='ajrak'] {
+  --bg: #101a45;
+  --bg-2: #0b1230;
+  --ink: #f4efe6;
+  --muted: #c9c3d6;
+  --accent: #ff5a73;
+  --on-accent: #101a45;
+  --accent-2: #f4efe6;
+  --accent-3: #a0152b;
+  --card: #f4efe6;
+  --card-ink: #101a45;
+  --card-muted: #4a4f7a;
+  --card-accent: #a0152b;
+  --field: #fffaf0;
+  --field-ink: #101a45;
+  --line: rgba(244, 239, 230, 0.35);
+  --radius: 0px;
+  --btn-radius: 0px;
+  --on-accent-2: #101a45;
+  --shadow: 8px 8px 0 #a0152b;
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.4rem, 16vw, 7.4rem);
+  --sc-1: #a0152b;
+  --sc-2: #ff7d8f;
+  --sc-ink: rgba(244, 239, 230, 0.9);
+  --sc-font: 'DM Serif Display', serif;
+  background: var(--bg) var(--pat-b);
+  background-size: 72px 72px;
+}
+
+[data-theme='ajrak'] .h2 {
+  font-style: italic;
+  color: #f4efe6;
+}
+[data-theme='ajrak'] .eyebrow {
+  color: #ff5a73;
+}
+[data-theme='ajrak'] .btn {
+  border-width: 2px;
+}
+[data-theme='ajrak'] .btn-solid {
+  background: #a0152b;
+  border-color: #f4efe6;
+  color: #f4efe6;
+}
+[data-theme='ajrak'] .btn-gold {
+  background: #f4efe6;
+  border-color: #f4efe6;
+  box-shadow: 5px 5px 0 #a0152b;
+}
+
+/* Hero: ajrak border bands */
+[data-theme='ajrak'] .hero {
+  padding-block: 4.5rem;
+}
+.aj-hero-art {
+  position: absolute;
+  inset: 0;
+}
+[data-theme='ajrak'] .hero::before,
+[data-theme='ajrak'] .hero::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  height: 72px;
+  background: var(--pat-a);
+  background-size: 72px 72px;
+  border-block: 4px solid #f4efe6;
+  z-index: 1;
+}
+[data-theme='ajrak'] .hero::before {
+  top: 0;
+}
+[data-theme='ajrak'] .hero::after {
+  bottom: 0;
+}
+[data-theme='ajrak'] .hero-body {
+  border: 0;
+  outline: 0;
+  padding-block: 4.8rem 4rem;
+  min-height: auto;
+  background: radial-gradient(ellipse at 50% 50%, #101a45 55%, transparent 100%);
+}
+[data-theme='ajrak'] .hero-names .n {
+  font-style: italic;
+  color: #f4efe6;
+  text-shadow: 4px 4px 0 #a0152b;
+}
+[data-theme='ajrak'] .hero-names .n2 {
+  color: #ff8d9e;
+  text-shadow: 4px 4px 0 #f4efe6;
+  -webkit-text-stroke: 0;
+}
+[data-theme='ajrak'] .hero-names .n2 {
+  text-shadow: 4px 4px 0 #a0152b;
+}
+[data-theme='ajrak'] .hero-bism {
+  color: #ff8d9e;
+}
+[data-theme='ajrak'] .hero-cue {
+  background: #f4efe6;
+  color: #101a45;
+  border-color: #f4efe6;
+  border-radius: 0;
+}
+
+[data-theme='ajrak'] .scratch-sec {
+  background: var(--pat-a);
+  background-size: 72px 72px;
+  position: relative;
+}
+[data-theme='ajrak'] .scratch-sec::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 18, 48, 0.7);
+}
+[data-theme='ajrak'] .scratch-sec .wrap {
+  position: relative;
+}
+[data-theme='ajrak'] .sc {
+  border: 6px solid #f4efe6;
+  box-shadow: 10px 10px 0 #a0152b;
+}
+[data-theme='ajrak'] .dc-day {
+  font-style: italic;
+}
+[data-theme='ajrak'] .ev,
+[data-theme='ajrak'] .family,
+[data-theme='ajrak'] .tick-u,
+[data-theme='ajrak'] .rsvp-box,
+[data-theme='ajrak'] .g-panel,
+[data-theme='ajrak'] .contacts li {
+  border: 3px solid #f4efe6;
+  box-shadow: 8px 8px 0 #a0152b;
+}
+[data-theme='ajrak'] .ev-date {
+  background: var(--pat-c);
+  background-size: 36px 36px;
+  text-shadow: 0 2px 0 #101a45;
+}
+[data-theme='ajrak'] .tick-u {
+  box-shadow: 5px 5px 0 #a0152b;
+}
+[data-theme='ajrak'] .foot {
+  background: #0b1230;
+  position: relative;
+  padding-top: 8rem;
+}
+[data-theme='ajrak'] .foot::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 72px;
+  background: var(--pat-a);
+  background-size: 72px 72px;
+  border-bottom: 4px solid #f4efe6;
+}
+
+/* ---- Entrance: the ajrak cloth ---- */
+[data-theme='ajrak'] .ent {
+  --ent-bg: #0b1230;
+  background: #0b1230;
+}
+.aj-under {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 90, 115, 0.25), transparent 55%), #0b1230;
+}
+.aj-cloth {
+  position: absolute;
+  inset: 0;
+  background: var(--pat-a);
+  background-size: 72px 72px;
+  transform: translateX(calc(var(--p, 0) * 108%));
+  box-shadow: -20px 0 40px rgba(0, 0, 0, 0.5);
+}
+html[dir='rtl'] .aj-cloth {
+  transform: translateX(calc(var(--p, 0) * -108%));
+}
+.aj-fringe {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: -14px;
+  width: 14px;
+  background: repeating-linear-gradient(#f4efe6 0 4px, transparent 4px 9px);
+}
+[data-theme='ajrak'] .ent-ui {
+  background: #f4efe6;
+  color: #101a45;
+  border: 4px solid #a0152b;
+  outline: 3px solid #f4efe6;
+  outline-offset: 4px;
+  padding: 1.6rem 1.8rem;
+  transition: none;
+}
+[data-theme='ajrak'] .ent-names {
+  font-style: italic;
+  color: #a0152b;
+}
+[data-theme='ajrak'] .ent-btn {
+  background: #101a45;
+  color: #f4efe6;
+  border-color: #101a45;
+  border-radius: 0;
+}
+[data-theme='ajrak'] .ent-hint {
+  color: #101a45;
+}
