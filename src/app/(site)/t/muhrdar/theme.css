@@ -1,0 +1,141 @@
+/* Muhrdar Seal. Powder blue, silver and antique gold. A wax seal cracks open onto a watercolour garden. */
+.tw[data-theme='muhrdar'] {
+  --bg: #eef2fa;
+  --bg-2: #dfe6f4;
+  --ink: #243454;
+  --muted: #647094;
+  --accent: #5b6f94;
+  --on-accent: #fff;
+  --accent-2: #cdb77a;
+  --accent-3: #8a9a6f;
+  --card: #fbfcff;
+  --card-ink: #243454;
+  --card-muted: #647094;
+  --card-accent: #5b6f94;
+  --field: #fff;
+  --field-ink: #243454;
+  --line: rgba(91, 111, 148, 0.22);
+  --radius: 18px;
+  --shadow: 0 18px 46px rgba(36, 52, 84, 0.16);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(3.2rem, 15vw, 6.6rem);
+  --names-weight: 500;
+  --sc-1: #aebfe0;
+  --sc-2: #eef3fb;
+  --sc-ink: rgba(36, 52, 84, 0.6);
+  --sc-font: var(--tf-d), serif;
+  background: linear-gradient(180deg, #eef2fa, #e3eaf6 45%, #eef2fa);
+}
+
+[data-theme='muhrdar'] .sec:not(.scratch-sec) {
+  background-image: var(--pat-a);
+  background-size: 120px 120px;
+}
+
+/* Hero: the watercolour garden sits behind soft navy type */
+[data-theme='muhrdar'] .hero-art {
+  opacity: 0.9;
+}
+[data-theme='muhrdar'] .hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(238, 242, 250, 0.15) 0%, rgba(238, 242, 250, 0.55) 62%, rgba(238, 242, 250, 0.92) 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+[data-theme='muhrdar'] .hero-names .n {
+  font-style: italic;
+  color: #2d3a5c;
+  text-shadow: 0 2px 24px rgba(255, 255, 255, 0.6);
+}
+[data-theme='muhrdar'] .hero-names .amp {
+  color: #cdb77a;
+}
+[data-theme='muhrdar'] .hero-kicker,
+[data-theme='muhrdar'] .hero-city {
+  color: #5b6f94;
+}
+[data-theme='muhrdar'] .hero-cue {
+  border-color: #aebfe0;
+  color: #2d3a5c;
+  background: rgba(255, 255, 255, 0.6);
+}
+[data-theme='muhrdar'] .h2 {
+  font-style: italic;
+  font-weight: 600;
+  color: #2d3a5c;
+}
+[data-theme='muhrdar'] .scratch-sec {
+  background: #dfe6f4;
+}
+[data-theme='muhrdar'] .sc {
+  border-radius: 50%;
+  border: 3px solid #aebfe0;
+  aspect-ratio: 1;
+  width: min(100%, 300px);
+  box-shadow: 0 0 0 8px #eef2fa, 0 0 0 9px #cdb77a, var(--shadow);
+}
+[data-theme='muhrdar'] .ev,
+[data-theme='muhrdar'] .family,
+[data-theme='muhrdar'] .tick-u,
+[data-theme='muhrdar'] .g-panel,
+[data-theme='muhrdar'] .rsvp-box {
+  border-color: rgba(91, 111, 148, 0.18);
+  box-shadow: 0 10px 30px rgba(36, 52, 84, 0.1);
+}
+[data-theme='muhrdar'] .ev-date {
+  background: linear-gradient(100deg, #5b6f94, #8a9a6f);
+}
+[data-theme='muhrdar'] .btn-solid {
+  background: #5b6f94;
+  color: #fff;
+}
+[data-theme='muhrdar'] .ev-actions .btn-solid {
+  background: var(--fn);
+}
+[data-theme='muhrdar'] .btn-gold {
+  background: #cdb77a;
+  border-color: #cdb77a;
+  color: #243454;
+}
+[data-theme='muhrdar'] .foot {
+  background: #dfe6f4;
+}
+
+/* ---- Entrance: wax seal, crack and zoom away ---- */
+[data-theme='muhrdar'] .ent {
+  --ent-bg: #c3d4ec;
+  background: radial-gradient(ellipse at 50% 38%, #dfe6f4, #aebfe0 120%);
+}
+.mh-seal {
+  width: min(62vw, 300px);
+  filter: drop-shadow(0 14px 26px rgba(36, 52, 84, 0.4));
+  animation: mh-breathe 3.4s ease-in-out infinite;
+}
+@keyframes mh-breathe {
+  50% {
+    transform: scale(1.03);
+  }
+}
+[data-theme='muhrdar'] .ent-ui {
+  margin-top: 30svh;
+  color: #243454;
+}
+[data-theme='muhrdar'] .ent-names {
+  font-style: italic;
+  color: #2d3a5c;
+}
+[data-theme='muhrdar'] .ent-btn {
+  background: #2d3a5c;
+  color: #eef2fa;
+  border-color: #cdb77a;
+}
+[data-theme='muhrdar'] .ent-hint {
+  color: #3f4f78;
+}
+[data-theme='muhrdar'] .ent[data-phase='opening'] .mh-seal {
+  animation: none;
+}
