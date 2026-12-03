@@ -1,0 +1,181 @@
+/* Gulmohar Gate. Blush peonies, antique gold and ivory. Garden doors swing open to a flowered arch. */
+.tw[data-theme='gulmohar'] {
+  --bg: #fbf4e8;
+  --bg-2: #f3e3d3;
+  --ink: #5c3a3f;
+  --muted: #8a6a6a;
+  --accent: #c9798f;
+  --on-accent: #fff;
+  --accent-2: #c9a05a;
+  --accent-3: #8a9a6f;
+  --card: #fffaf2;
+  --card-ink: #5c3a3f;
+  --card-muted: #8a6a6a;
+  --card-accent: #c9798f;
+  --field: #fff;
+  --field-ink: #5c3a3f;
+  --line: rgba(201, 121, 143, 0.22);
+  --radius: 6px;
+  --shadow: 0 16px 40px rgba(92, 58, 63, 0.14);
+  --f-d: var(--tf-d), Georgia, serif;
+  --f-n: var(--tf-n), Georgia, serif;
+  --f-b: var(--tf-b), system-ui, sans-serif;
+  --names-size: clamp(2.9rem, 13vw, 5.6rem);
+  --names-weight: 400;
+  --sc-1: #e7a9b8;
+  --sc-2: #fbf4e8;
+  --sc-ink: rgba(92, 58, 63, 0.6);
+  --sc-font: var(--tf-d), serif;
+  background: var(--bg) var(--pat-a);
+  background-size: 90px 90px;
+}
+
+/* Hero: arched flowered frame, same pointed-arch shape as the entrance plaque.
+   clip-path uses a percentage-based polygon approximation of the cusped arch so it
+   scales correctly to the card's own box instead of a fixed pixel grid. */
+[data-hero='frame'][data-theme='gulmohar'] .hero-body {
+  border: none;
+  outline: none;
+  clip-path: polygon(
+    0% 12%, 2% 8%, 6% 5%, 12% 2.5%, 20% 1%, 30% 0%, 40% 0%, 50% 1.5%,
+    60% 0%, 70% 0%, 80% 1%, 88% 2.5%, 94% 5%, 98% 8%, 100% 12%,
+    100% 100%, 0% 100%
+  );
+  background: #fffaf2;
+  padding: 7rem 1.8rem 3rem;
+  max-width: 560px;
+  position: relative;
+}
+[data-hero='frame'][data-theme='gulmohar'] .hero-body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(
+    0% 12%, 2% 8%, 6% 5%, 12% 2.5%, 20% 1%, 30% 0%, 40% 0%, 50% 1.5%,
+    60% 0%, 70% 0%, 80% 1%, 88% 2.5%, 94% 5%, 98% 8%, 100% 12%,
+    100% 100%, 0% 100%
+  );
+  border: 3px solid #c9a05a;
+  pointer-events: none;
+}
+[data-theme='gulmohar'] .hero {
+  padding-block: clamp(1.4rem, 4vw, 2.6rem);
+}
+[data-theme='gulmohar'] .hero-art {
+  opacity: 0.55;
+}
+[data-theme='gulmohar'] .hero-names .n {
+  font-style: italic;
+  color: #7a3c4c;
+}
+[data-theme='gulmohar'] .hero-names .amp {
+  color: #c9798f;
+}
+[data-theme='gulmohar'] .hero-kicker,
+[data-theme='gulmohar'] .hero-city {
+  color: #a9707f;
+}
+[data-theme='gulmohar'] .hero-invite {
+  color: #8a6a6a;
+}
+[data-theme='gulmohar'] .hero-cue {
+  border-color: #c9798f;
+  color: #7a3c4c;
+}
+[data-theme='gulmohar'] .h2 {
+  font-style: italic;
+  color: #7a3c4c;
+}
+[data-theme='gulmohar'] .scratch-sec {
+  background: #f3e3d3;
+}
+[data-theme='gulmohar'] .sc {
+  border-radius: 50% 50% 8px 8px / 60% 60% 8px 8px;
+  border: 2px solid #c9a05a;
+}
+[data-theme='gulmohar'] .ev-date {
+  background: linear-gradient(100deg, #c9798f, #c9a05a);
+}
+[data-theme='gulmohar'] .btn-solid {
+  background: #c9798f;
+  color: #fff;
+}
+[data-theme='gulmohar'] .ev-actions .btn-solid {
+  background: var(--fn);
+}
+[data-theme='gulmohar'] .btn-gold {
+  background: #c9a05a;
+  border-color: #c9a05a;
+  color: #fffaf2;
+}
+[data-theme='gulmohar'] .foot {
+  background: #f3e3d3;
+}
+
+/* ---- Entrance: floral double doors swing open ---- */
+[data-theme='gulmohar'] .ent {
+  --ent-bg: #f3e3d3;
+  background: #f3e3d3;
+}
+[data-theme='gulmohar'] .ent-a,
+[data-theme='gulmohar'] .ent-b {
+  background: none;
+}
+.gh-panel {
+  position: absolute;
+  inset-block: 0;
+  width: 50%;
+  height: 100%;
+  transition: transform 1.2s cubic-bezier(0.65, 0, 0.25, 1);
+}
+.gh-panel-l {
+  left: 0;
+}
+.gh-panel-r {
+  right: 0;
+}
+[data-theme='gulmohar'] .ent[data-phase='opening'] .gh-panel-l {
+  transform: translateX(-104%);
+}
+[data-theme='gulmohar'] .ent[data-phase='opening'] .gh-panel-r {
+  transform: translateX(104%);
+}
+html[dir='rtl'] [data-theme='gulmohar'] .ent[data-phase='opening'] .gh-panel-l {
+  transform: translateX(104%);
+}
+html[dir='rtl'] [data-theme='gulmohar'] .ent[data-phase='opening'] .gh-panel-r {
+  transform: translateX(-104%);
+}
+.gh-plaque {
+  position: absolute;
+  z-index: 3;
+  width: min(26vw, 110px);
+  filter: drop-shadow(0 8px 16px rgba(92, 58, 63, 0.35));
+  animation: gh-glow 3s ease-in-out infinite;
+}
+@keyframes gh-glow {
+  50% {
+    transform: scale(1.04);
+  }
+}
+[data-theme='gulmohar'] .ent[data-phase='opening'] .gh-plaque {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+[data-theme='gulmohar'] .ent-ui {
+  position: absolute;
+  bottom: max(2rem, 6svh);
+  color: #5c3a3f;
+}
+[data-theme='gulmohar'] .ent-names {
+  font-style: italic;
+  color: #7a3c4c;
+}
+[data-theme='gulmohar'] .ent-btn {
+  background: #c9798f;
+  color: #fffaf2;
+  border-color: #c9a05a;
+}
+[data-theme='gulmohar'] .ent-hint {
+  color: #8a6a6a;
+}
