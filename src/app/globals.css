@@ -1,0 +1,498 @@
+/* ==========================================================================
+   Tokens, base, language switch, shared pieces
+   ========================================================================== */
+
+:root {
+  --night-950: #050d0b;
+  --night-900: #08130f;
+  --night-800: #0c1f1a;
+  --emerald-800: #0f3a30;
+  --emerald-700: #14503f;
+  --gold-200: #f2e2b0;
+  --gold-300: #e6cd8a;
+  --gold-400: #d4b062;
+  --gold-500: #c19a45;
+  --gold-700: #8a6a26;
+  --ivory-50: #fdf9ef;
+  --ivory-100: #f8f0de;
+  --ivory-200: #efe3c7;
+  --rose-700: #7a1c33;
+  --rose-600: #9b2a45;
+  --ink: #1d1b17;
+  --ink-soft: #4d483d;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.25, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.9, 0.4);
+
+  --display: var(--f-display), 'Cormorant Garamond', Georgia, serif;
+  --script: var(--f-script), 'Snell Roundhand', cursive;
+  --sans: var(--f-sans), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --arabic: var(--f-arabic), 'Amiri', 'Traditional Arabic', serif;
+  --urdu: var(--f-urdu), 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+
+  --foil: linear-gradient(100deg, #a9792a 0%, #f1d98f 22%, #c9a14a 38%, #fff3c4 50%, #c9a14a 62%, #8f6d24 80%, #d4b062 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  background: var(--night-950);
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--night-950);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+p,
+figure,
+blockquote,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 3px;
+}
+
+svg {
+  display: block;
+}
+
+/* ---- Language: both are in the HTML, one is shown ---- */
+
+html[data-lang='en'] [lang='ur'],
+html[data-lang='ur'] [lang='en'] {
+  display: none !important;
+}
+
+[lang='ur'] {
+  font-family: var(--urdu);
+  line-height: 2.1;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-style: normal !important;
+  word-spacing: 0.04em;
+}
+
+/* Nastaliq is small at the same size as Latin. Never let Urdu fall below a readable size. */
+[lang='ur'] {
+  font-size: max(1.05rem, 1em);
+}
+
+[lang='ar'] {
+  font-family: var(--arabic);
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+/* ---- Layout helpers ---- */
+
+.wrap {
+  width: min(100% - 2.5rem, 1120px);
+  margin-inline: auto;
+}
+
+.wrap.narrow {
+  width: min(100% - 2.5rem, 720px);
+}
+
+.sec {
+  position: relative;
+  padding-block: clamp(4.5rem, 12vw, 8rem);
+  isolation: isolate;
+}
+
+.sec--paper {
+  --edge: var(--ivory-100);
+  background-color: var(--ivory-100);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .18 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color: var(--ink);
+  --btn-bg: var(--emerald-800);
+  --btn-fg: var(--ivory-50);
+  --btn-line: rgba(15, 58, 48, 0.4);
+  --divider-bg: var(--ivory-100);
+}
+
+.sec--dark {
+  --edge: var(--night-800);
+  background: var(--night-800);
+  color: var(--ivory-50);
+  --divider-bg: var(--night-800);
+}
+
+.sec--emerald {
+  --edge: var(--emerald-800);
+  background: var(--emerald-800);
+  color: var(--ivory-50);
+  --divider-bg: var(--emerald-800);
+}
+
+.sec--dark::after,
+.sec--emerald::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23d4b062' stroke-opacity='.1'%3E%3Cpath d='M28 6l4.2 6.2 7.4-1.3-1.3 7.4L44.5 22l-6.2 4.2 1.3 7.4-7.4-1.3L28 38.5l-4.2-6.2-7.4 1.3 1.3-7.4L11.5 22l6.2-4.2-1.3-7.4 7.4 1.3z'/%3E%3C/svg%3E");
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+/* Row of pointed arches that crowns each section. */
+.edge {
+  position: absolute;
+  inset-inline: 0;
+  top: -22px;
+  height: 23px;
+  background-color: var(--edge);
+  -webkit-mask: var(--edge-mask) repeat-x bottom / 56px 23px;
+  mask: var(--edge-mask) repeat-x bottom / 56px 23px;
+  --edge-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 23'%3E%3Cpath d='M0 23V17C0 10 9 7 28 0C47 7 56 10 56 17V23Z'/%3E%3C/svg%3E");
+}
+
+.edge--night {
+  --edge: var(--night-950);
+}
+
+/* ---- Type ---- */
+
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--gold-700);
+}
+
+.sec--dark .eyebrow,
+.sec--emerald .eyebrow {
+  color: var(--gold-300);
+}
+
+.h2 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.3rem, 7.5vw, 3.8rem);
+  line-height: 1.1;
+  margin-top: 0.5rem;
+}
+
+.h2 [lang='ur'] {
+  font-size: 0.74em;
+  line-height: 1.8;
+}
+
+.divider {
+  display: block;
+  width: min(280px, 70%);
+  height: auto;
+  margin: 1.2rem auto;
+  color: var(--gold-500);
+}
+
+.sec--dark .divider,
+.sec--emerald .divider {
+  color: var(--gold-400);
+}
+
+/* ---- Scroll reveal. Only hidden when JavaScript is on. ---- */
+
+html.js .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 1s var(--ease-out),
+    transform 1s var(--ease-out);
+}
+
+html.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- Buttons ---- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.2;
+  transition:
+    transform 0.35s var(--ease-out),
+    background-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.btn [lang='ur'] {
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-solid {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+}
+
+.btn-link {
+  background: transparent;
+  border-color: var(--btn-line);
+  color: inherit;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #f6e4a8, #c9a14a 50%, #8a6a26);
+  color: #2b1d05;
+  padding-inline: 1.9rem;
+  box-shadow: 0 10px 24px -12px rgba(138, 106, 38, 0.8);
+}
+
+/* ---- Floating controls ---- */
+
+.lang-toggle {
+  position: fixed;
+  z-index: 60;
+  top: max(0.8rem, env(safe-area-inset-top));
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(8, 19, 15, 0.64);
+  border: 1px solid rgba(212, 176, 98, 0.5);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.lang-toggle {
+  transition:
+    transform 0.5s var(--ease-out),
+    opacity 0.4s;
+}
+
+.lang-toggle.away {
+  transform: translateY(-160%);
+  opacity: 0;
+}
+
+.lt {
+  min-width: 46px;
+  min-height: 34px;
+  padding: 0.25rem 0.85rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gold-200);
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.lt-ur {
+  font-family: var(--arabic);
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+html[data-lang='en'] .lt-en,
+html[data-lang='ur'] .lt-ur {
+  background: var(--gold-300);
+  color: #2b1d05;
+}
+
+.music {
+  position: fixed;
+  z-index: 60;
+  inset-inline-start: max(0.9rem, env(safe-area-inset-left));
+  bottom: max(0.9rem, env(safe-area-inset-bottom));
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 176, 98, 0.55);
+  background: rgba(8, 19, 15, 0.7);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+}
+
+.bars i {
+  width: 3px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--gold-300);
+  transform-origin: bottom;
+  opacity: 0.6;
+}
+
+.music.on .bars i {
+  opacity: 1;
+  animation: bars 1s ease-in-out infinite;
+}
+
+.music.on .bars i:nth-child(2) {
+  animation-delay: -0.3s;
+}
+.music.on .bars i:nth-child(3) {
+  animation-delay: -0.6s;
+}
+.music.on .bars i:nth-child(4) {
+  animation-delay: -0.15s;
+}
+
+.petals {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  pointer-events: none;
+  transition: opacity 0.7s;
+}
+
+/* ---- Keyframes shared by several parts ---- */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes sway {
+  from {
+    transform: rotate(-3.5deg);
+  }
+  to {
+    transform: rotate(3.5deg);
+  }
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 0.95;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  55% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.72;
+  }
+}
+@keyframes bars {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(2.6);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes foil {
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: -220% 0;
+  }
+}
+
+/* ---- Reduced motion: keep layout and colour, drop movement ---- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  html.js .rv {
+    transform: none;
+  }
+}
