@@ -1,0 +1,353 @@
+/* ==========================================================================
+   Hero: night courtyard
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(5.5rem, 13svh, 8rem) 1.25rem clamp(9rem, 28svh, 16rem);
+  text-align: center;
+  color: var(--ivory-50);
+  background: var(--night-900);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -5;
+  background:
+    radial-gradient(90% 55% at 50% 0%, #1b5a49 0%, rgba(20, 80, 63, 0) 70%),
+    radial-gradient(75% 42% at 50% 100%, rgba(233, 162, 63, 0.42), rgba(233, 162, 63, 0) 72%),
+    linear-gradient(#0a1f19, #07140f 55%, #0b241d);
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff6dc;
+}
+
+.star.tw {
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.hero-moon {
+  position: absolute;
+  z-index: -3;
+  right: clamp(1rem, 9vw, 8rem);
+  bottom: clamp(9rem, 38svh, 20rem);
+  width: clamp(64px, 15vw, 120px);
+  height: auto;
+  opacity: 0.95;
+}
+
+.lantern {
+  position: absolute;
+  top: 0;
+  width: clamp(38px, 9vw, 62px);
+  height: auto;
+  transform-origin: 50% 0;
+  animation: sway 5.5s ease-in-out infinite alternate;
+}
+
+.lantern-l {
+  left: clamp(0.7rem, 6vw, 5rem);
+}
+
+.lantern-r {
+  right: clamp(0.7rem, 6vw, 5rem);
+}
+
+.fanoos-flame {
+  animation: flicker 3.6s ease-in-out infinite;
+  transform-origin: 50% 70%;
+}
+
+.fanoos-halo {
+  animation: flicker 4.4s ease-in-out infinite;
+}
+
+.hero-skyline {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  z-index: -1;
+  width: 100%;
+  height: clamp(150px, 32svh, 340px);
+}
+
+.sk-far {
+  fill: #1a5242;
+  opacity: 0.75;
+}
+.sk-mid {
+  fill: #0d3027;
+}
+.sk-near {
+  fill: #050d0a;
+}
+.sk-win {
+  fill: #ffcf6e;
+  animation: flicker 5s ease-in-out infinite;
+}
+
+/* ---- Content. Items marked .hx start hidden and rise in once the window has opened. ---- */
+
+.hero-content {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: min(100%, 760px);
+}
+
+.hx {
+  opacity: 0;
+}
+
+.invite:not([data-stage='intro']) .hx {
+  animation: rise 1.3s var(--ease-out) calc(var(--d, 0) * 1s) both;
+}
+
+.bismillah {
+  font-family: var(--arabic);
+  font-size: clamp(1.4rem, 5.2vw, 2rem);
+  line-height: 1.8;
+  color: var(--gold-300);
+  margin-bottom: 0.4rem;
+}
+
+.hero .eyebrow {
+  color: var(--gold-300);
+}
+
+.names {
+  display: grid;
+  justify-items: center;
+  margin-top: 0.8rem;
+  line-height: 1;
+}
+
+.name-wrap {
+  display: block;
+}
+
+.name {
+  display: block;
+  padding: 0.04em 0.14em 0.12em;
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(4.4rem, min(22vw, 14svh), 9.4rem);
+  line-height: 1.02;
+  background: var(--foil);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  clip-path: inset(-25% 100% -25% -10%);
+}
+
+.invite:not([data-stage='intro']) .name {
+  animation:
+    wipe 1.7s var(--ease-out) calc(var(--d, 0) * 1s) both,
+    foil 10s linear 4s infinite;
+}
+
+/* Urdu names: solid gold, never clipped to the text (it would cut the descenders). */
+.name[lang='ur'] {
+  font-family: var(--urdu);
+  font-size: clamp(3.2rem, min(15vw, 11svh), 6rem);
+  line-height: 1.75;
+  padding: 0;
+  background: none;
+  color: var(--gold-200);
+  -webkit-text-fill-color: currentColor;
+  clip-path: inset(-25% -10% -25% 100%);
+}
+
+.invite:not([data-stage='intro']) .name[lang='ur'] {
+  animation: wipe-rtl 1.7s var(--ease-out) calc(var(--d, 0) * 1s) both;
+}
+
+.amp {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: -0.2rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.7rem, 6vw, 2.7rem);
+  color: var(--gold-400);
+}
+
+.amp::before,
+.amp::after {
+  content: '';
+  width: clamp(2rem, 9vw, 4rem);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-400));
+}
+
+.amp::after {
+  transform: scaleX(-1);
+}
+
+/* Nastaliq name tails hang low; give the connector room. */
+html[data-lang='ur'] .amp {
+  margin-block: 1.2rem 0.2rem;
+}
+
+.amp [lang='ur'] {
+  font-family: var(--urdu);
+  font-size: 0.7em;
+  line-height: 1.8;
+}
+
+.invite-line {
+  margin-top: 1rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.1rem, 4vw, 1.45rem);
+  color: rgba(253, 249, 239, 0.85);
+}
+
+.invite-line [lang='ur'] {
+  font-size: 0.9em;
+}
+
+.hero-date {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  margin-top: 1.6rem;
+}
+
+.hd-weekday,
+.hd-city {
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+.hd-main {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.35rem 1.3rem;
+  border-block: 1px solid rgba(212, 176, 98, 0.5);
+}
+
+.hd-day {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(3.6rem, 14vw, 5.4rem);
+  line-height: 1;
+  color: var(--gold-200);
+}
+
+.hd-month {
+  display: grid;
+  text-align: start;
+  font-family: var(--display);
+  font-size: clamp(1.4rem, 5vw, 1.9rem);
+  line-height: 1.15;
+}
+
+.hd-month [lang='ur'] {
+  line-height: 1.7;
+}
+
+.hd-year {
+  font-size: 0.8em;
+  letter-spacing: 0.22em;
+  color: var(--gold-300);
+}
+
+.guest-tag {
+  margin-top: 1.6rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid rgba(212, 176, 98, 0.55);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  color: var(--gold-200);
+  background: rgba(8, 19, 15, 0.45);
+}
+
+.guest-tag [lang='ur'] {
+  line-height: 1.8;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 2.6rem;
+  left: 50%;
+  translate: -50% 0;
+  width: 26px;
+  height: 42px;
+  border: 1.5px solid var(--gold-400);
+  border-radius: 14px 14px 12px 12px;
+  display: grid;
+  justify-items: center;
+  padding-top: 8px;
+}
+
+.scroll-cue span {
+  width: 4px;
+  height: 8px;
+  border-radius: 3px;
+  background: var(--gold-300);
+  animation: cue 1.9s ease-in-out infinite;
+}
+
+@keyframes cue {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  80%,
+  100% {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+}
+
+@keyframes wipe {
+  from {
+    clip-path: inset(-25% 100% -25% -10%);
+  }
+  to {
+    clip-path: inset(-25% -10% -25% -10%);
+  }
+}
+
+@keyframes wipe-rtl {
+  from {
+    clip-path: inset(-25% -10% -25% 100%);
+  }
+  to {
+    clip-path: inset(-25% -10% -25% -10%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name,
+  .name[lang='ur'] {
+    clip-path: none;
+  }
+}

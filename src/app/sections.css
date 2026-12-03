@@ -1,0 +1,785 @@
+/* ==========================================================================
+   Sections below the hero
+   ========================================================================== */
+
+.sec-head {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  margin-bottom: clamp(2rem, 6vw, 3.5rem);
+}
+
+/* ---- Invitation / families / ayah ---- */
+
+.welcome .wrap {
+  display: grid;
+  justify-items: center;
+  gap: 1.6rem;
+  text-align: center;
+}
+
+.monogram {
+  width: clamp(130px, 34vw, 180px);
+  height: auto;
+  color: var(--gold-500);
+}
+
+.mono-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spin 90s linear infinite;
+}
+
+.families {
+  display: grid;
+  gap: 1.4rem;
+  align-items: center;
+  width: 100%;
+}
+
+@media (min-width: 720px) {
+  .families {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 2rem;
+  }
+}
+
+.family-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-700);
+}
+
+.family-name {
+  margin-top: 0.2rem;
+  font-family: var(--display);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.family-name [lang='ur'] {
+  font-size: 1.1rem;
+  line-height: 2;
+}
+
+.family-person {
+  font-family: var(--script);
+  font-size: clamp(3rem, 11vw, 3.8rem);
+  line-height: 1.2;
+  color: var(--rose-700);
+}
+
+.family-person [lang='ur'] {
+  font-size: 0.62em;
+  line-height: 1.8;
+}
+
+.family-and {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 2rem;
+  color: var(--gold-500);
+}
+
+.family-and [lang='ur'] {
+  font-size: 1.2rem;
+}
+
+.lede {
+  max-width: 36rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.2rem, 4vw, 1.45rem);
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.lede [lang='ur'] {
+  font-size: 1.05rem;
+  line-height: 2.2;
+}
+
+.verse {
+  position: relative;
+  width: 100%;
+  padding: 2rem 1.4rem 1.6rem;
+  border: 1px solid rgba(193, 154, 69, 0.6);
+  border-radius: 24px;
+  background: rgba(255, 253, 246, 0.55);
+}
+
+.verse::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(193, 154, 69, 0.3);
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.verse-ar {
+  font-family: var(--arabic);
+  font-size: clamp(1.55rem, 5.8vw, 2.1rem);
+  line-height: 2.1;
+  color: var(--emerald-800);
+}
+
+.verse-tr {
+  margin-top: 0.8rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.verse-tr [lang='ur'] {
+  font-size: 1rem;
+  line-height: 2.2;
+}
+
+.verse figcaption {
+  margin-top: 1rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-700);
+}
+
+/* ---- Countdown ---- */
+
+.countdown .wrap {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+/* The reveal wrapper is a grid item; without this it shrinks to its content and the dials collapse. */
+.countdown .wrap > .rv {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+}
+
+.cd {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.5rem, 3vw, 1.6rem);
+  width: min(100%, 640px);
+  margin-top: 1rem;
+}
+
+.cd-dial {
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+}
+
+.cd-face {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+
+.cd-face svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cd-track {
+  fill: none;
+  stroke: rgba(212, 176, 98, 0.22);
+  stroke-width: 2.4;
+}
+
+.cd-ring {
+  fill: none;
+  stroke: var(--gold-400);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.95s linear;
+}
+
+.cd-num {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(1.8rem, 8.5vw, 3.1rem);
+  line-height: 1;
+  color: var(--gold-200);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+.cd-label [lang='ur'] {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.cd-over {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--gold-200);
+}
+
+/* ---- Celebrations ---- */
+
+.ev-list {
+  display: grid;
+  gap: 1.6rem;
+  width: min(100%, 420px);
+  margin-inline: auto;
+}
+
+@media (min-width: 900px) {
+  .ev-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.8rem;
+    width: 100%;
+    align-items: stretch;
+  }
+}
+
+.ev {
+  --ev-bg: #fff;
+  --ev-ink: var(--ink);
+  --ev-accent: var(--gold-700);
+  --ev-line: rgba(193, 154, 69, 0.6);
+  position: relative;
+  display: flex;
+  border-radius: 190px 190px 28px 28px;
+  background: var(--ev-bg);
+  color: var(--ev-ink);
+  box-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.4) inset,
+    0 34px 50px -30px rgba(30, 14, 0, 0.6);
+}
+
+.ev::before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border: 1px solid var(--ev-line);
+  border-radius: 181px 181px 20px 20px;
+  pointer-events: none;
+}
+
+.ev--marigold {
+  --ev-bg: linear-gradient(180deg, #fff7de 0%, #f9deaa 100%);
+  --ev-ink: #2f4a1a;
+  --ev-accent: #b4600c;
+  --ev-line: rgba(180, 96, 12, 0.5);
+  --btn-bg: #2f4a1a;
+  --btn-fg: #fff6dc;
+  --btn-line: rgba(47, 74, 26, 0.5);
+}
+
+.ev--crimson {
+  --ev-bg: linear-gradient(180deg, #7d1d36 0%, #4a0f20 100%);
+  --ev-ink: #fdf2e6;
+  --ev-accent: #f2d28a;
+  --ev-line: rgba(242, 210, 138, 0.55);
+  --btn-bg: #f2d28a;
+  --btn-fg: #3a0b18;
+  --btn-line: rgba(242, 210, 138, 0.55);
+}
+
+.ev--emerald {
+  --ev-bg: linear-gradient(180deg, #17594a 0%, #0a2a22 100%);
+  --ev-ink: #fbf6e8;
+  --ev-accent: #e6cd8a;
+  --ev-line: rgba(230, 205, 138, 0.55);
+  --btn-bg: #e6cd8a;
+  --btn-fg: #14301f;
+  --btn-line: rgba(230, 205, 138, 0.55);
+}
+
+.ev-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0 1.5rem 2rem;
+  text-align: center;
+}
+
+.ev-flower {
+  width: 96px;
+  height: 96px;
+  margin: 2.6rem auto 0.6rem;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.25));
+}
+
+.ev-kicker {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--ev-accent);
+}
+
+.ev-name {
+  margin-top: 0.1rem;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 8vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.ev-name [lang='ur'] {
+  font-size: 0.85em;
+  line-height: 1.8;
+}
+
+.ev-tag {
+  max-width: 17rem;
+  margin-top: 0.3rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  opacity: 0.88;
+}
+
+.ev-tag [lang='ur'] {
+  font-size: 0.9rem;
+  line-height: 2;
+}
+
+.ev-date {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 1.2rem 0 1rem;
+  padding: 0.25rem 1.1rem;
+  border-block: 1px solid var(--ev-line);
+}
+
+.ev-day {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 3.6rem;
+  line-height: 1;
+  color: var(--ev-accent);
+}
+
+.ev-monthyear {
+  display: grid;
+  text-align: start;
+}
+
+.ev-month {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.ev-month [lang='ur'] {
+  line-height: 1.7;
+}
+
+.ev-weekday {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.ev-weekday [lang='ur'] {
+  font-size: 0.85rem;
+}
+
+.ev-meta {
+  display: grid;
+  gap: 0.85rem;
+  width: 100%;
+  text-align: start;
+}
+
+.ev-meta li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ev-meta li [lang='ur'] {
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.ev-meta small {
+  display: block;
+  font-size: 0.82rem;
+  opacity: 0.8;
+}
+
+.ev-meta b {
+  font-weight: 600;
+}
+
+.ev-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-top: 0.1rem;
+  color: var(--ev-accent);
+}
+
+.ev-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+.ev-actions .btn {
+  padding-inline: 1.05rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.11em;
+}
+
+/* On tall phones, each card slides over the previous one.
+   Must come after the base .ev rule, which sets position: relative. */
+@media (max-width: 899px) and (min-height: 820px) {
+  .ev {
+    position: sticky;
+    top: calc(4.2rem + var(--i) * 0.9rem);
+  }
+}
+
+/* ---- Story ---- */
+
+.story-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .story-grid {
+    grid-template-columns: 0.8fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.story-art svg {
+  width: min(70vw, 300px);
+  height: auto;
+  margin-inline: auto;
+  filter: drop-shadow(0 30px 30px rgba(0, 0, 0, 0.35));
+}
+
+.story-copy {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+@media (min-width: 860px) {
+  .story-copy {
+    justify-items: start;
+    text-align: start;
+  }
+  .story-copy .divider {
+    margin-inline: 0;
+  }
+}
+
+.story-body {
+  max-width: 32rem;
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 3.6vw, 1.45rem);
+  line-height: 1.6;
+  color: rgba(253, 249, 239, 0.92);
+}
+
+.story-body [lang='ur'] {
+  font-size: 1.05rem;
+  line-height: 2.3;
+}
+
+/* ---- RSVP ---- */
+
+.rsvp .wrap {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.rsvp-by {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.rsvp-card {
+  width: 100%;
+  margin-top: 1.6rem;
+  padding: 1.8rem 1.4rem;
+  text-align: start;
+  background: #fffaf0;
+  border: 1px solid rgba(193, 154, 69, 0.6);
+  border-radius: 26px;
+  box-shadow: 0 30px 50px -34px rgba(60, 40, 0, 0.5);
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0 0 1.3rem;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.field-label {
+  padding: 0;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-700);
+}
+
+.field-label [lang='ur'] {
+  font-size: 0.95rem;
+}
+
+.field-label em {
+  font-style: normal;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--ink-soft);
+}
+
+.field input[type='text'],
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.6rem 0.1rem;
+  border: 0;
+  border-bottom: 1.5px solid rgba(138, 106, 38, 0.5);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--display);
+  font-size: 1.3rem;
+  color: var(--ink);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.field textarea {
+  padding: 0.7rem 0.8rem;
+  border: 1.5px solid rgba(138, 106, 38, 0.4);
+  border-radius: 14px;
+  resize: vertical;
+}
+
+.field input[type='text']:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--gold-500);
+  box-shadow: 0 8px 14px -12px var(--gold-500);
+}
+
+.field input[aria-invalid='true'] {
+  border-color: var(--rose-600);
+}
+
+.choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.choice {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid rgba(138, 106, 38, 0.5);
+  border-radius: 999px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.choice [lang='ur'] {
+  line-height: 1.7;
+}
+
+.choice input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.choice.on {
+  background: var(--emerald-800);
+  border-color: var(--emerald-800);
+  color: var(--ivory-50);
+}
+
+.choice:focus-within {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 2px;
+}
+
+.form-error {
+  min-height: 1.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--rose-600);
+}
+
+.rsvp-form .btn-gold {
+  width: 100%;
+}
+
+.rsvp-done {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  text-align: center;
+  padding-block: 1rem;
+}
+
+.rsvp-done-title {
+  font-family: var(--display);
+  font-size: 1.8rem;
+}
+
+.rsvp-done .btn-link {
+  --btn-line: rgba(15, 58, 48, 0.4);
+}
+
+/* ---- Footer ---- */
+
+.foot {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(5rem, 14vw, 8rem) 0 clamp(11rem, 36vw, 17rem);
+  text-align: center;
+  color: var(--ivory-50);
+  background: linear-gradient(#08130f, #050d0b);
+  overflow: hidden;
+}
+
+.foot .edge {
+  top: 0;
+  display: none;
+}
+
+.foot-copy {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+}
+
+.foot-dua {
+  max-width: 30rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.2rem, 4vw, 1.5rem);
+  line-height: 1.5;
+  color: var(--gold-200);
+}
+
+.foot-dua [lang='ur'] {
+  font-size: 1.05rem;
+  line-height: 2.2;
+}
+
+.foot-names {
+  font-family: var(--script);
+  font-size: clamp(2.6rem, 10vw, 3.6rem);
+  line-height: 1.3;
+  color: var(--gold-300);
+}
+
+.foot-names [lang='ur'] {
+  font-family: var(--urdu);
+  font-size: 0.6em;
+  line-height: 2;
+}
+
+.foot-tag {
+  font-size: 0.78rem;
+  letter-spacing: 0.3em;
+  color: var(--gold-400);
+}
+
+.foot-wassalam {
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(253, 249, 239, 0.7);
+}
+
+.foot-wassalam [lang='ur'] {
+  font-size: 1rem;
+}
+
+.foot-top {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid rgba(212, 176, 98, 0.5);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--gold-300);
+}
+
+.foot-top [lang='ur'] {
+  font-size: 0.95rem;
+}
+
+.foot-skyline {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  z-index: -1;
+  width: 100%;
+  height: clamp(130px, 28vw, 280px);
+  opacity: 0.95;
+}
+
+.foot-lantern {
+  position: absolute;
+  top: 0;
+  width: clamp(34px, 8vw, 54px);
+  height: auto;
+  transform-origin: 50% 0;
+  animation: sway 6s ease-in-out infinite alternate;
+}
+
+.foot-lantern-l {
+  left: clamp(0.7rem, 8vw, 6rem);
+}
+
+.foot-lantern-r {
+  right: clamp(0.7rem, 8vw, 6rem);
+}
